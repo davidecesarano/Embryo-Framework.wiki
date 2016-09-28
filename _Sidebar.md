@@ -6,7 +6,7 @@
 
 # Le Basi
 
-* Routing
+* [[Routing]]
 * Controllers
 * Models
 * Middleware
