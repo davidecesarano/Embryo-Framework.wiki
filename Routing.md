@@ -15,3 +15,25 @@ $router->get('foo', function(){
 ### Controller
 
 `$router->get('pages', 'Page@listAll');`
+
+## Metodi del router
+
+Il router consente identificare non solo la URI ma anche il metodo che il client deve utilizzare per poter eseguire la richiesta.
+
+### GET
+
+'$router->get($uri, $callback);'
+
+### POST
+
+'$router->post($uri, $callback);'
+
+### AJAX
+
+'$router->ajaxGet($uri, $callback);'
+
+'$router->ajaxPost($uri, $callback);'
+
+### ANY
+
+'$router->any($uri, $callback);'
