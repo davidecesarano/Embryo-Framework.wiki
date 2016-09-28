@@ -22,18 +22,18 @@ Il router consente identificare non solo la URI ma anche il metodo che il client
 
 ### GET
 
-'$router->get($uri, $callback);'
+`$router->get($uri, $callback);`
 
 ### POST
 
-'$router->post($uri, $callback);'
+`$router->post($uri, $callback);`
 
 ### AJAX
 
-'$router->ajaxGet($uri, $callback);'
+`$router->ajaxGet($uri, $callback);`
 
-'$router->ajaxPost($uri, $callback);'
+`$router->ajaxPost($uri, $callback);`
 
 ### ANY
 
-'$router->any($uri, $callback);'
+`$router->any($uri, $callback);`
