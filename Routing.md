@@ -1,0 +1,1 @@
+I _route_ dell'applicazione sono definiti all'interno del file `app/core/App.php`.
