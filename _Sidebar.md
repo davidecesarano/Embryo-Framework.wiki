@@ -7,11 +7,11 @@
 # Le Basi
 
 + [[Routing]]
-    - Definizione
-    - [Routing#2---metodi](Metodi)
-    - Parametri
-    - Middleware
-    - Gruppi
+    - [Definizione](Routing#1---definizione)
+    - [Metodi](Routing#2---metodi)
+    - [Parametri](Routing#3---parametri)
+    - [Middleware](Routing#4---middleware)
+    - [Gruppi](Routing#5---gruppi)
 * Controllers
 * Models
 * Middleware
