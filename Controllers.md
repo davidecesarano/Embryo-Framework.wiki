@@ -1,6 +1,6 @@
-I controllers sono contenuti nella directory **app/controllers**. All'interno di quest'ultima è possibile creare ulteriori sottocartelle corrispondenti ad altrettanto _namespace_.
+I _controllers_ sono contenuti nella directory **app/controllers**. All'interno di quest'ultima è possibile creare ulteriori sottocartelle corrispondenti ad altrettanto _namespace_.
 
-Un controller è una semplice classe che presenta diversi metodi pubblici. Ciascuno di questi ultimi viene associato ad una  URI e ad un metodo HTTP. Per associare una URI ad un determinato controller si usa la sintassi `NomeController@nomeMetodo`. Si noti che il controller estende la classe `Controller` di base.
+Un _controller_ è una semplice classe che presenta diversi metodi pubblici. Ciascuno di questi ultimi viene associato ad una URI e ad un metodo HTTP. Per associare una URI ad un determinato _controller_ si usa la sintassi `NomeController@nomeMetodo`. Si noti che il _controller_ estende la classe `Controller` di base.
 
 ```
 <?php namespace Controllers;
