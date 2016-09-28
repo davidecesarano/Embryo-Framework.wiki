@@ -6,8 +6,8 @@ Nella directory **app/core** è presente il file **Config.php** in cui sono cont
 define('DB_HOST', '');				
 define('DB_DATABASE', '');
 define('DB_USER', '');
-define('DB_PASS', '');
-```
+define('DB_PASS', '');```
+
 ### E-Mail
 
 ### Temi
