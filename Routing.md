@@ -37,3 +37,29 @@ Il router consente identificare non solo la URI ma anche il metodo che il client
 ### ANY
 
 `$router->any($uri, $callback);`
+
+## Parametri
+
+## Gruppi di route
+
+## Middleware
+
+## Namespace
+
+## Esempio
+
+La nostra applicazione prevede la presenza di tre pagine: home page, about us, contacts.
+
+```
+// home page
+$router->get('', 'Page@index');
+
+// about us
+$router->get('about-us', 'Page@about_us');
+
+// contacts
+$router->get('contacts', 'Page@contacts');
+
+// form contacts
+$router->ajaxPost('contacts/send', 'Page@contacts_send');
+```
