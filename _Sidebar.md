@@ -1,5 +1,5 @@
 # Introduzione
 
-* [Installazione]
-* [Directory]
-* [Configurazioni]
+* [[Installazione]]
+* [[Directory]]
+* [[Configurazioni]]
