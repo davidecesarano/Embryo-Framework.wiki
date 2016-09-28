@@ -45,14 +45,14 @@ Le URI dei routes possono contenere dei parametri che possono essere passati din
 1. **:url** - Consentito l'utilizzo di lettere, numeri e alcuni caratteri speciali. 
 2. **:id** - Consentito l'utilizzo di soli numeri interi.
 
-Esempio di utilizzo per una _closure_.
+### Closure
 
 ```
 $router->get('page/:id', function($id){
     echo $id;
 });
 ```
-Esempio di utilizzo per un _controller_.
+### Controller
 
 `$router->get('page/:id', 'Page@viewById');`
 
@@ -64,6 +64,8 @@ public function viewById($id){
 }
 ```
 
+### Più parametri
+
 E' possibile utilizzare più parametri per un solo route.
 
 ```
@@ -72,9 +74,38 @@ $router->get('post/:id/comments/:url', function($id, $url){
 });
 ```
 
-## 4 - Gruppi di route
+## 4 - Middleware
 
-## 5 - Middleware
+## 5 - Gruppi di route
+
+Il metodo `$router->group()` consente di impostare un **prefisso** e/o uno o più **middleware** comuni a più route.
+
+### Prefisso
+
+```
+$router->group('prefix', function() use($router){
+    $router->get('foo', 'Test@foo');
+    $router->get('foo-2', function(){
+        //..
+    });
+});
+```
+
+### Middleware
+
+```
+$router->group('prefix', ['middleware' => 'Test'], function() use($router){
+    $router->get('foo', 'Test@foo');
+});
+```
+
+E' possible aggiungere al middleware di gruppo uno o più middleware al route singolo.
+
+```
+$router->group('prefix', ['middleware' => 'Test'], function() use($router){
+    $router->get('foo', ['middleware' => 'Test.Two', 'Test@foo']);
+});
+```
 
 ## 6 - Namespace
 
