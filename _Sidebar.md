@@ -8,7 +8,7 @@
 
 + [[Routing]]
     - Definizione
-    - [Routing#2---metodi](Routing#2---metodi)
+    - [Routing#2---metodi](Metodi)
     - Parametri
     - Middleware
     - Gruppi
