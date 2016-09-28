@@ -56,6 +56,14 @@ Esempio di utilizzo per un _controller_.
 
 `$router->get('page/:id', 'Page@viewById');`
 
+Il parametro, in questo caso, può essere richiamato nel metodo `viewById()` del _controller_ Page.
+
+```
+public function viewById($id){
+    echo $id;
+}
+```
+
 E' possibile utilizzare più parametri per un solo route.
 
 ```
