@@ -78,7 +78,7 @@ $router->get('post/:id/comments/:url', function($id, $url){
 
 ## 5 - Gruppi di route
 
-Il metodo `$router->group()` consente di impostare un **prefisso** e/o uno o più **middleware** comuni a più route.
+Il metodo `$router->group()` consente di impostare un **prefisso** e, eventualmente, uno o più **middleware** comuni a più route.
 
 ### Prefisso
 
@@ -99,7 +99,7 @@ $router->group('prefix', ['middleware' => 'Test'], function() use($router){
 });
 ```
 
-E' possible aggiungere al middleware di gruppo uno o più middleware al route singolo.
+E' possible aggiungere al middleware di gruppo uno o più middleware del route singolo.
 
 ```
 $router->group('prefix', ['middleware' => 'Test'], function() use($router){
