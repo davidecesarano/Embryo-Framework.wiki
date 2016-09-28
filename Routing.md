@@ -76,6 +76,24 @@ $router->get('post/:id/comments/:url', function($id, $url){
 
 ## 4 - Middleware
 
+E' possibile assegnare uno o più middleware ad un route.
+
+### Closure
+
+```
+$router->get('foo', ['middleware' => 'Test', function(){
+    //...
+}]);
+```
+
+### Controller
+
+`$router->get('foo', ['middleware' => 'Test', 'Foo@index']);`
+
+### Più middleware
+
+`$router->get('foo', ['middleware' => ['Test', 'Test_2'], 'Foo@index']);`
+
 ## 5 - Gruppi di route
 
 Il metodo `$router->group()` consente di impostare un **prefisso** e, eventualmente, uno o più **middleware** comuni a più route.
