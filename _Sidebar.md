@@ -7,7 +7,7 @@
 # Le Basi
 
 * [[Routing]]
-* * test
+- test
 * Controllers
 * Models
 * Middleware
