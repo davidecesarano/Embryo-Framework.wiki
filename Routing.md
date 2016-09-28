@@ -67,4 +67,10 @@ $router->get('contacts', 'Page@contacts');
 
 // form contacts
 $router->ajaxPost('contacts/send', 'Page@contacts_send');
+
+// users
+$router->get('users', 'User@listAll');
+
+// user
+$router->get('user/:id', 'User@viewById');
 ```
