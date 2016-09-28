@@ -1,6 +1,6 @@
 I _route_ dell'applicazione sono definiti all'interno del file `app/core/App.php`.
 
-## 1 - Definire un route
+## 1 - Definizione
 
 Per definire un _route_ si utilizza l'oggetto `$router`. L'URI del route può invocare un _controller_ o una _closure_.
 
@@ -16,7 +16,7 @@ $router->get('foo', function(){
 
 `$router->get('pages', 'Page@listAll');`
 
-## 2 - Metodi del router
+## 2 - Metodi
 
 Il router consente identificare non solo la URI ma anche il metodo che il client deve utilizzare per poter eseguire la richiesta.
 
@@ -94,7 +94,7 @@ $router->get('foo', ['middleware' => 'Test', function(){
 
 `$router->get('foo', ['middleware' => ['Test', 'Test_2'], 'Foo@index']);`
 
-## 5 - Gruppi di route
+## 5 - Gruppi
 
 Il metodo `$router->group()` consente di impostare un **prefisso** e, eventualmente, uno o più **middleware** comuni a più route.
 
