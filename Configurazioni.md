@@ -21,6 +21,17 @@ $this->set('EMAIL_PASSWORD', '');
 
 ### Temi
 
+```
+$this->set('THEME_NAME', 'default');
+$this->set('THEME_DASHBOARD_NAME', 'default');
+```
+
 ### SEO
+
+```
+$this->set('SEO_TITLE', '');
+$this->set('SEO_KEYWORDS', '');
+$this->set('SEO_DESCRIPTION', '');
+```
 
 ### Google Analytics
