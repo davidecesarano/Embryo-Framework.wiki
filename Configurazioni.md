@@ -35,3 +35,9 @@ $this->set('SEO_DESCRIPTION', '');
 ```
 
 ### Google Analytics
+
+```
+$this->set('GA_PROFILE_ID', '');
+$this->set('GA_SERVICE_ACCOUNT', '');
+$this->set('GA_SERVICE_KEY', '');
+```
