@@ -1,4 +1,4 @@
-Nella directory **app/core** è presente il file **Config.php** in cui sono contenute le configurazioni dell’applicazione. Ad eccezione delle configurazioni del database (definite in delle costanti), i restanti contesti dell'applicazione sono definiti mediante il metodo `set()` della classe **Config**. Tale metodo, utile se si utilizza la versione _CMS_ del framework, consente la modifica delle configurazioni mediante l'utilizzo di una _dashboard_. Nella versione _Basic_ il metodo restituirà una costante.
+Nella directory `app/core` è presente il file `Config.php` in cui sono contenute le configurazioni dell’applicazione. Ad eccezione delle configurazioni del database (definite in delle costanti), i restanti contesti dell'applicazione sono definiti mediante il metodo `set()` della classe `Config`. Tale metodo, utile se si utilizza la versione _CMS_ del framework, consente la modifica delle configurazioni mediante l'utilizzo di una _dashboard_. Nella versione _Basic_ il metodo restituirà una costante.
 
 ### Database
 
