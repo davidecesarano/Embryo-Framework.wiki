@@ -40,6 +40,18 @@ Il router consente identificare non solo la URI ma anche il metodo che il client
 
 ## Parametri
 
+Le URI dei routes possono contenere dei parametri che possono essere passati dinamicamente al controller o alla closure. I filtri sono due:
+1. :url - 
+2. :id -
+
+### Closure
+
+```
+$router->get('page/:id', function($id){
+    echo $id;
+});
+```
+
 ## Gruppi di route
 
 ## Middleware
