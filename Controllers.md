@@ -16,13 +16,23 @@ Un controller è una semplice classe che presenta diversi metodi pubblici. Ciasc
 	}
         
         /**
-         * Example
+         * Visualizza da id
+         *
+         * @param int $id
          */
-        public function example(){
-            //..
+        public function viewById($id){
+            
+            $this->loadModel('page');
+            $this->view->page = $this->page_model->viewById($id);
+            $this->loadView('page');
+
         }
-		
+
     }
 
 ?>
 ```
+
+Il _route_ del _controller_ può essere definito in questo modo:
+
+`$router->get('page/:id', 'Page@viewById');`
