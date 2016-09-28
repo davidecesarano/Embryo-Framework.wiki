@@ -1,3 +1,5 @@
+## 1 - Directory
+
 La struttura di un progetto Embryo è la seguente:
 
 | Directory | Descrizione |
@@ -14,3 +16,5 @@ La struttura di un progetto Embryo è la seguente:
 | public | Contiene tutte le risorse statiche pubbliche. |
 | public/themes | Contiene i temi, suddivisi in cartelle, dell'applicazione (JS, CSS, immagini, fonts). |
 | vendor | Contiene tutte le dipendenze. |
+
+## 2 - Permessi
