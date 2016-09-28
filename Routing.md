@@ -48,7 +48,12 @@ Il router consente identificare non solo la URI ma anche il metodo che il client
 
 ## Esempio
 
-La nostra applicazione prevede la presenza di tre pagine: home page, about us, contacts.
+L'applicazione prevede:
+* Home Page.
+* Pagina 'About Us'.
+* Pagina 'Contacts' nella quale è presente un form per inviare una richiesta di informazioni.
+* Pagina 'Users' con l'elenco di tutti gli utenti registrati al sito.
+* Pagina 'User' in cui sono contenute le informazioni dell'utente; tali informazioni sono prelevate da un database mysql attraverso l'id dell'utente.
 
 ```
 // home page
