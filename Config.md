@@ -12,6 +12,12 @@ define('DB_USER', '');
 define('DB_PASS', '');
 ```
 
+### Tema
+
+```
+$this->set('THEME_NAME', 'default');
+```
+
 ### E-Mail
 
 ```
@@ -19,13 +25,6 @@ $this->set('EMAIL_HOST', '');
 $this->set('EMAIL_PORT', '');
 $this->set('EMAIL_USERNAME', '');
 $this->set('EMAIL_PASSWORD', '');
-```
-
-### Temi
-
-```
-$this->set('THEME_NAME', 'default');
-$this->set('THEME_DASHBOARD_NAME', 'default');
 ```
 
 ### SEO
