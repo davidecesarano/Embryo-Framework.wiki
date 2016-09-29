@@ -1,4 +1,4 @@
-Le configurazioni dell'applicazione sono contenute nel file **app/core/Config.php**.
+Le configurazioni dell'applicazione sono contenute nella classe `Config` del file **app/core/Config.php**.
 
 Ad eccezione delle configurazioni del database (definite in delle costanti), i restanti contesti dell'applicazione sono definiti mediante il metodo `set()` della classe `Config`. Tale metodo, utile se si utilizza la versione CMS del _framework_, consente la modifica delle configurazioni mediante l'utilizzo di una _dashboard_. Nella versione _Basic_ il metodo restituirà una costante.
 
