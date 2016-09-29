@@ -1,8 +1,8 @@
-I _route_ dell'applicazione sono definiti nel file **app/core/App.php**.
+Il processo di _routing_ delle richieste è composto da una serie di operazioni che permettono ad Embryo di interpretare una richiesta HTTP in modo da associarvi l'esecuzione di una _closure_ o di un _controller_.
 
 ## 1 - Definizione
 
-Il processo di _routing_ delle richieste è composto da una serie di operazioni che permettono ad Embryo di interpretare una richiesta HTTP in modo da associarvi l'esecuzione di una _closure_ o di un _controller_. Per definire un _route_ si utilizza l'oggetto `$router`.
+I _route_ dell'applicazione sono definiti nel file **app/core/App.php**. Per definire un _route_ si utilizza l'oggetto `$router`.
 
 ### Closure
 
