@@ -11,8 +11,7 @@
 * [[Models]]
 * [[Controllers]]
 * [[Middleware]]
-* [[Views]]
-* Templating
+* [[Views e Templating]]
 
 # Helpers
 
