@@ -1,6 +1,6 @@
 Un modello fornisce i metodi di accesso ai dati utili dell'applicazione.
 
-I _models_ dell'applicazione sono contenuti nella directory **app/models**. All'interno di quest'ultima è possibile creare ulteriori sottocartelle corrispondenti ad altrettanto _namespace_. Se, ad esempio, si volesse creare una cartella P
+I _models_ dell'applicazione sono contenuti nella directory **app/models**. All'interno di quest'ultima è possibile creare ulteriori sottocartelle corrispondenti ad altrettanto _namespace_. Il _namespace_ utilizzato nel modello deve necessariamente riflettere il percorso del file. Se, ad esempio, nella cartella app/models si crea una sottocartella Page, il file del modello deve contenere il namespace Models\Page.
 
 Un modello estende la classe `Model` di base.
 
