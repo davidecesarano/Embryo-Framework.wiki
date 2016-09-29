@@ -9,7 +9,7 @@ Un modello estende la classe `Model` di base.
 
     use Core\Model;
     class Page extends Model {
-        //..
+        //...
     }
 
 ?>
@@ -25,7 +25,8 @@ E' buona prassi definire il nome della tabella del database MySQL in una proprie
         
         private $table = 'pages';
         
-       //..
+       //...
+
     }
 
 ?>
