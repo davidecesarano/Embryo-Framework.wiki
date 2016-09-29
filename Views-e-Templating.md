@@ -1,4 +1,4 @@
-Le _views_ rappresentano il componente di Embryo che si occupa di definire la struttura delle pagine HTML e dei dati che verranno serviti agli utenti. I file delle _views_ sono contenuti in una sottocartella della directory **app/template** definita attraverso la classe `Config` nel file **app/core/Config.php**.
+Le _views_ rappresentano il componente di Embryo che si occupa di definire la struttura delle pagine HTML e dei dati che verranno serviti agli utenti. I file delle _views_ sono contenuti in una sottocartella della directory **app/template** definita attraverso la classe `[[Config]]`.
 
 `$this->set('THEME', 'default');`
 
