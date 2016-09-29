@@ -1,11 +1,11 @@
 # Introduzione
 
 * [[Installazione]]
-* [[Struttura di un Progetto]]
-* [[Configurazioni]]
+* [[Direcotry]]
 
 # Le Basi
 
+* [[Config]]
 * [[Routing]]
 * [[Controllers]]
 * Models
