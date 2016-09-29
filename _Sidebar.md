@@ -2,7 +2,7 @@
 
 * [[Installazione]]
 * [[Directory]]
-* Namespace
+* [[Namespace]]
 
 # Le Basi
 
