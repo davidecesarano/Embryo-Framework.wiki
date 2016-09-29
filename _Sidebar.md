@@ -1,7 +1,8 @@
 # Introduzione
 
 * [[Installazione]]
-* [[Direcotry]]
+* [[Directory]]
+* Namespace
 
 # Le Basi
 
@@ -10,7 +11,7 @@
 * [[Models]]
 * [[Controllers]]
 * [[Middleware]]
-* Views
+* [[Views]]
 * Templating
 
 # Helpers
