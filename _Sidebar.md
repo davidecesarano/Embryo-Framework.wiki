@@ -9,7 +9,7 @@
 * [[Routing]]
 * [[Models]]
 * [[Controllers]]
-* Middleware
+* [[Middleware]]
 * Views
 * Templating
 
