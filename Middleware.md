@@ -4,3 +4,4 @@ I middleware rappresentano dei componenti della applicazione web che fungono da 
 
 ## 1 - Definizione
 
+I middleware dell'applicazione sono contenuti nella directory **app/middleware**. 
