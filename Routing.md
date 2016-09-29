@@ -18,7 +18,7 @@ $router->get('foo', function(){
 
 ## 2 - Metodi
 
-Il _router_ consente identificare non solo la URI ma anche il metodo che il client deve utilizzare per poter eseguire la richiesta. I metodi sono cinque: `get()`, `post()`, `ajaxGet()`, `ajaxPost()`, `any()`.
+Il _router_ consente di identificare non solo la URI ma anche il metodo che il client deve utilizzare per poter eseguire la richiesta. I metodi sono cinque: `get()`, `post()`, `ajaxGet()`, `ajaxPost()`, `any()`.
 
 ## 3 - Parametri
 
