@@ -20,12 +20,12 @@ $router->get('foo', function(){
 
 Il router consente identificare non solo la URI ma anche il metodo che il client deve utilizzare per poter eseguire la richiesta.
 
-| Metodo richiesta HTTP | Metodo del Router |
-|-----------------------|------------------------------------------------------|
-| GET | $router->get('foo', 'Page@foo'); |
-| POST | $router->get('contacts/send', 'Form@contacts_send'); |
-| AJAX e POST | Contiene tutta la logica Web dell’applicazione. |
-| AJAX e GET | Contiene tutti gli helper. |
+| Metodo richiesta HTTP | Route |
+|-----------------------|-----------------------------------------------------------|
+| GET | `$router->get('foo', 'Page@foo');` |
+| POST | `$router->post('contacts/send', 'Form@contacts_send');` |
+| AJAX e POST | `$router->ajaxPost('contacts/send', 'Form@contacts_send');` |
+| AJAX e GET | `$router->ajaxGet('foo', 'Page@foo');` |
 
 ### ANY
 
