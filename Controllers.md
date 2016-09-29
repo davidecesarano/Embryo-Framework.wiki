@@ -2,6 +2,19 @@ Un _controller_ interpreta i dati in input provenienti dall'utente rimappandoli 
 
 I _controllers_ dell'applicazione sono contenuti nella directory **app/controllers**. In quest'ultima è possibile creare ulteriori sottocartelle secondo le specifiche dello standard [PSR-4](https://github.com/davidecesarano/Embryo-Framework/wiki/Namespace).
 
+Un _controller_ estende la classe `Controller` di base.
+
+```
+<?php namespace Controllers;
+
+    use Core\Controller;
+    class Page extends Controller {
+        //...
+    }
+
+?>
+```
+
 Un _controller_ è una semplice classe che presenta diversi metodi pubblici. Ciascuno di questi ultimi viene associato ad una URI e ad un metodo HTTP. Per associare una URI ad un determinato _controller_ si usa la sintassi `NomeClasse@nomeMetodo`, dove `NomeClasse` è il nome della classe del _controller_ e `nomeMetodo` è il metodo della classe.
 
 `$router->get('page/:id', 'Page@viewById');`
