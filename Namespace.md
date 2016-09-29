@@ -4,7 +4,7 @@ Lo standard PSR-4 prevede, nella definizione delle classi, la seguente forma:
 
 `\<NamespaceName>(\<SubNamespaceNames>)*\<ClassName>`
 
-Questo standard si applica in Embryo per la creazione di **models**, **controllers** e **middleware**.
+In Embryo questo standard può essere applicato per la creazione di **models**, **controllers** e **middleware**.
 
 | Nome della Classe | Namespace | Directory | Percorso del File |
 |----------------------------|----------------------|---------------------------|-----------------------------------|
