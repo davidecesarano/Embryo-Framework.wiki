@@ -58,8 +58,10 @@ I metodi di un modello sono utilizzati per ottenere e restituire dati al _contro
     use Core\Model;
     class Page extends Model {
 
+        private $table = 'pages';
+
         public function __construct(){
-            parent::database();
+            parent::database(DB_ENGINE, DB_HOST, DB_DATABASE, DB_USER, DB_PASS););
         }
         
         public function viewById($id){
