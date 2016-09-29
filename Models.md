@@ -1,6 +1,6 @@
 Un modello fornisce i metodi di accesso ai dati utili dell'applicazione.
 
-I _models_ dell'applicazione sono contenuti nella directory **app/models**. All'interno di quest'ultima è possibile creare ulteriori sottocartelle corrispondenti ad altrettanto _namespace_ il quale deve necessariamente riflettere il percorso del file. Se, ad esempio, nella cartella app/models si crea una sottocartella Blog, il file Post.php del modello Post deve contenere il namespace Models\Blog.
+I _models_ dell'applicazione sono contenuti nella directory **app/models**. All'interno di quest'ultima è possibile creare ulteriori sottocartelle corrispondenti ad altrettanto _namespace_ il quale deve necessariamente riflettere il percorso del file. Se, ad esempio, nella cartella app/models si crea una sottocartella Blog, il file Post.php del modello Post deve contenere il _namespace_ Models\Blog.
 
 Un modello estende la classe `Model` di base.
 
@@ -61,7 +61,7 @@ I metodi di un modello sono utilizzati per ottenere e restituire dati al _contro
         private $table = 'pages';
 
         public function __construct(){
-            parent::database(DB_ENGINE, DB_HOST, DB_DATABASE, DB_USER, DB_PASS););
+            parent::database(DB_ENGINE, DB_HOST, DB_DATABASE, DB_USER, DB_PASS);
         }
         
         public function viewById($id){
