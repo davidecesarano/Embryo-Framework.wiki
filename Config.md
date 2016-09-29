@@ -44,6 +44,8 @@ $this->set('GA_SERVICE_KEY', '');
 
 ### Middleware
 
+```
 $this->middlewares(array(
     'Middleware_1' => 'Middleware@action'
 ));
+```
