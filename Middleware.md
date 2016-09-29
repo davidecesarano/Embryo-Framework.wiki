@@ -18,3 +18,13 @@ I middleware dell'applicazione sono contenuti nella directory **app/middleware**
 
 ?>
 ```
+
+Se si desidera assegnare un middleware a delle _routes_ è necessario definirlo nel file **app/core/Config.php** mediante il metodo `middleware()`.
+
+```
+$this->middleware(array(
+    'Auth' => 'Auth',
+    'Token' => 'Token',
+    ...
+));
+```
