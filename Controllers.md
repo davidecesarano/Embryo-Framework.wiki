@@ -2,7 +2,12 @@ Un _controller_ interpreta i dati in input provenienti dall'utente rimappandoli 
 
 I _controllers_ dell'applicazione sono contenuti nella directory **app/controllers**. In quest'ultima è possibile creare ulteriori sottocartelle secondo le specifiche dello standard [PSR-4](https://github.com/davidecesarano/Embryo-Framework/wiki/Namespace).
 
-Un _controller_ estende la classe `Controller` di base.
+Un _controller_ estende la classe `Controller` di base. Attraverso il metodo `__construct()` del _controller_ è possibile ereditare dalla classe `Core\Controller`:
+
+* il metodo `loadModel()`, 
+* il metodo `loadView()`,
+* il metodo `loadError404()`
+* l'oggetto $db, 
 
 ```
 <?php namespace Controllers;
