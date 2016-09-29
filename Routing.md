@@ -4,7 +4,7 @@ Il processo di _routing_ delle richieste è composto da una serie di operazioni 
 
 I _route_ dell'applicazione sono definiti nel file **app/core/App.php**. Per definire un _route_ si utilizza l'oggetto `$router`.
 
-### Closure
+Esempio di esecuzione di una _closure_.
 
 ```
 $router->get('foo', function(){
@@ -12,7 +12,7 @@ $router->get('foo', function(){
 });
 ```
 
-### Controller
+Esempio di esecuzione di un _controller_.
 
 `$router->get('pages', 'Page@listAll');`
 
@@ -27,14 +27,14 @@ Le URI dei _routes_ possono contenere dei parametri che possono essere passati d
 1. **:url** - Consentito l'utilizzo di lettere, numeri e alcuni caratteri speciali. 
 2. **:id** - Consentito l'utilizzo di soli numeri interi.
 
-### Closure
+Esempio di esecuzione di una _closure_.
 
 ```
 $router->get('page/:id', function($id){
     echo $id;
 });
 ```
-### Controller
+Esempio di esecuzione di un _controller_:
 
 `$router->get('page/:id', 'Page@viewById');`
 
@@ -45,8 +45,6 @@ public function viewById($id){
     echo $id;
 }
 ```
-
-### Più parametri
 
 E' possibile utilizzare più parametri per un solo _route_.
 
@@ -60,7 +58,7 @@ $router->get('post/:id/comments/:url', function($id, $url){
 
 E' possibile assegnare uno o più middleware ad un _route_.
 
-### Closure
+Esempio di esecuzione di una _closure_:
 
 ```
 $router->get('foo', ['middleware' => 'Test', function(){
@@ -68,7 +66,7 @@ $router->get('foo', ['middleware' => 'Test', function(){
 }]);
 ```
 
-### Controller
+Esempio di esecuzione di un _controller_:
 
 `$router->get('foo', ['middleware' => 'Test', 'Foo@index']);`
 
