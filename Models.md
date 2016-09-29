@@ -1,6 +1,6 @@
 Un modello fornisce i metodi di accesso ai dati utili dell'applicazione.
 
-I _models_ dell'applicazione sono contenuti nella directory **app/models**. All'interno di quest'ultima è possibile creare ulteriori sottocartelle secondo le specifiche dello standard .
+I _models_ dell'applicazione sono contenuti nella directory **app/models**. In quest'ultima è possibile creare ulteriori sottocartelle secondo le specifiche dello standard [PSR-4](https://github.com/davidecesarano/Embryo-Framework/wiki/Namespace).
 
 Un modello estende la classe `Model` di base.
 
