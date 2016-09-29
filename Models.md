@@ -31,7 +31,7 @@ E' buona prassi definire il nome della tabella del database MySQL in una proprie
 ?>
 ```
 
-Attraverso il metodo `__construct()` del modello è possibile ereditare il metodo statico `database()` della classe `Core\Model` il quale restituisce un'istanza della classe `Helpers\Database`. Tale istanza potrà essere utilizzata in tutti i metodi del modello mediante l'utilizzo dell'oggetto `$this->db`.
+Attraverso il metodo `__construct()` del modello è possibile ereditare il metodo statico `database()` della classe `Core\Model` il quale restituisce un'istanza della classe `Helpers\Database`. Tale istanza potrà essere utilizzata in tutti i metodi del modello mediante l'utilizzo dell'oggetto `$db`.
 
 ```
 <?php namespace Models;
