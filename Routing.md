@@ -70,7 +70,7 @@ Esempio di esecuzione di un _controller_:
 
 `$router->get('foo', ['middleware' => 'Test', 'Foo@index']);`
 
-### Più middleware
+Esempio di utilizzo con più middleware:
 
 `$router->get('foo', ['middleware' => ['Test', 'Test_2'], 'Foo@index']);`
 
