@@ -1,4 +1,4 @@
-Nella directory `app/core` è presente il file `Config.php` in cui sono contenute le configurazioni dell’applicazione. Ad eccezione delle configurazioni del database (definite in delle costanti), i restanti contesti dell'applicazione sono definiti mediante il metodo `set()` della classe `Config`. Tale metodo, utile se si utilizza la versione _CMS_ del framework, consente la modifica delle configurazioni mediante l'utilizzo di una _dashboard_. Nella versione _Basic_ il metodo restituirà una costante.
+Le configurazioni dell'applicazione sono contenute nel file `Config.php` nella cartella `app/core`. Ad eccezione delle configurazioni del database (definite in delle costanti), i restanti contesti dell'applicazione sono definiti mediante il metodo `set()` della classe `Config`. Tale metodo, utile se si utilizza la versione _CMS_ del framework, consente la modifica delle configurazioni mediante l'utilizzo di una _dashboard_. Nella versione _Basic_ il metodo restituirà una costante.
 
 ### Database
 
@@ -41,3 +41,9 @@ $this->set('GA_PROFILE_ID', '');
 $this->set('GA_SERVICE_ACCOUNT', '');
 $this->set('GA_SERVICE_KEY', '');
 ```
+
+### Middleware
+
+$this->middlewares(array(
+    'Middleware_1' => 'Middleware@action'
+));
