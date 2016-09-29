@@ -18,18 +18,7 @@ $router->get('foo', function(){
 
 ## 2 - Metodi
 
-Il router consente identificare non solo la URI ma anche il metodo che il client deve utilizzare per poter eseguire la richiesta.
-
-| Metodo richiesta HTTP | Route |
-|-----------------------|-----------------------------------------------------------|
-| GET | `$router->get('foo', 'Page@foo');` |
-| POST | `$router->post('contacts/send', 'Form@contacts_send');` |
-| AJAX e POST | `$router->ajaxPost('contacts/send', 'Form@contacts_send');` |
-| AJAX e GET | `$router->ajaxGet('foo', 'Page@foo');` |
-
-### ANY
-
-`$router->any($uri, $callback);`
+Il router consente identificare non solo la URI ma anche il metodo che il client deve utilizzare per poter eseguire la richiesta. I metodi sono cinque: `get()`, `post()`, `ajaxGet()`, `ajaxPost()`, `any()`.
 
 ## 3 - Parametri
 
