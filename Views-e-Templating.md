@@ -2,7 +2,7 @@ Le _views_ rappresentano il componente di Embryo che si occupa di definire la st
 
 `$this->set('THEME_NAME', 'default');`
 
-Le _views_ vengono definite nei `controllers` una volta impostata la logica di business dell'applicazione: ciò avviene con il metodo `loadView()`. Il file verrà automaticamente ricercato e richiamato all'interno della sottocartella indicata come tema dell'applicazione. Non è necessario indicare l'estensione del file da richiamare.
+Le _views_ vengono definite nei _controllers_ una volta impostata la logica di business dell'applicazione: ciò avviene con il metodo `loadView()`. Il file verrà automaticamente richiamato dalla sottocartella indicata come tema dell'applicazione. Non è necessario indicare l'estensione del file da richiamare.
 
 ```
 public function viewById($id){
