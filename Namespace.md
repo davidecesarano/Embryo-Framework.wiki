@@ -1,4 +1,4 @@
-La metodologia di utilizzo dei _namespace_ in Embryo è delineata nel [[PSR-4]](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-4-autoloader.md). Questa specifica fornisce una convenzione standard per i nomi dei file, delle classi e dei _namespace_, in modo da consentire la scrittura di codice _plug-and-play_ e l'_autoloading_ dei file.
+La metodologia di utilizzo dei _namespace_ in Embryo è delineata nel [PSR-4](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-4-autoloader.md). Questa specifica fornisce una convenzione standard per i nomi dei file, delle classi e dei _namespace_, in modo da consentire la scrittura di codice _plug-and-play_ e l'_autoloading_ dei file.
 
 Lo standard PSR-4 utilizza per le classi la seguente forma:
 
