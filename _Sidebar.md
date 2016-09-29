@@ -7,8 +7,8 @@
 
 * [[Config]]
 * [[Routing]]
+* [[Models]]
 * [[Controllers]]
-* Models
 * Middleware
 * Views
 * Templating
