@@ -4,7 +4,7 @@ Il processo di _routing_ delle richieste è composto da una serie di operazioni 
 
 I _route_ dell'applicazione sono definiti nel file **app/core/App.php**. Per definire un _route_ si utilizza l'oggetto `$router`.
 
-Esempio di esecuzione di una _closure_.
+Esempio di esecuzione di una _closure_:
 
 ```
 $router->get('foo', function(){
@@ -12,22 +12,22 @@ $router->get('foo', function(){
 });
 ```
 
-Esempio di esecuzione di un _controller_.
+Esempio di esecuzione di un _controller_:
 
 `$router->get('pages', 'Page@listAll');`
 
-## 2 - Metodi
+### Metodi
 
 Il _router_ consente di identificare non solo la URI ma anche il metodo che il client deve utilizzare per poter eseguire la richiesta. I metodi sono cinque: `get()`, `post()`, `ajaxGet()`, `ajaxPost()`, `any()`.
 
-## 3 - Parametri
+### Parametri
 
 Le URI dei _routes_ possono contenere dei parametri che possono essere passati dinamicamente al _controller_ o alla _closure_. I parametri sono due:
 
 1. **:url** - Consentito l'utilizzo di lettere, numeri e alcuni caratteri speciali. 
 2. **:id** - Consentito l'utilizzo di soli numeri interi.
 
-Esempio di esecuzione di una _closure_.
+Esempio di esecuzione di una _closure_:
 
 ```
 $router->get('page/:id', function($id){
@@ -54,7 +54,7 @@ $router->get('post/:id/comments/:url', function($id, $url){
 });
 ```
 
-## 4 - Middleware
+### Middleware
 
 E' possibile assegnare uno o più middleware ad un _route_.
 
@@ -74,11 +74,11 @@ Esempio di esecuzione di un _controller_:
 
 `$router->get('foo', ['middleware' => ['Test', 'Test_2'], 'Foo@index']);`
 
-## 5 - Gruppi
+### Gruppi
 
 Il metodo `$router->group()` consente di impostare un **prefisso** e, eventualmente, uno o più **middleware** comuni a più _route_.
 
-### Prefisso
+Esempio di utilizzo di un prefisso:
 
 ```
 $router->group('prefix', function() use($router){
@@ -89,7 +89,7 @@ $router->group('prefix', function() use($router){
 });
 ```
 
-### Middleware
+Esempio di utilizzo di un middleware:
 
 ```
 $router->group('prefix', ['middleware' => 'Test'], function() use($router){
