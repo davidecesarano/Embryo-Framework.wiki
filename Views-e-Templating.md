@@ -1,8 +1,8 @@
 Le _views_ rappresentano il componente di Embryo che si occupa di definire la struttura delle pagine HTML e dei dati che verranno serviti agli utenti. I file delle _views_ sono contenuti in una sottocartella della directory **app/template** definita attraverso nella classe [[Config]].
 
-`$this->set('THEME', 'default');`
+`$this->set('THEME_NAME', 'default');`
 
-Le _views_ vengono definite all'interno dei `controller` una volta impostata la logica di business dell'applicazione. Ciò avviene mediante l'utilizzo del metodo `loadView()`. Il file verrà automaticamente ricercato e richiamato all'interno della sottocartella indicata come tema dell'applicazione. Non è necessario indicare l'estensione del file da richiamare.
+Le _views_ vengono definite nei `controllers` una volta impostata la logica di business dell'applicazione: ciò avviene con il metodo `loadView()`. Il file verrà automaticamente ricercato e richiamato all'interno della sottocartella indicata come tema dell'applicazione. Non è necessario indicare l'estensione del file da richiamare.
 
 ```
 public function viewById($id){
@@ -25,7 +25,7 @@ public function viewById($id){
 }       
 ```
 
-La variabile `$title` potrà essere utilizata nel file **page.php** in questo modo:
+La variabile `$title` potrà essere utilizzata nel file **page.php** in questo modo:
 
 ```
 <html>
@@ -37,3 +37,4 @@ La variabile `$title` potrà essere utilizata nel file **page.php** in questo mo
     </body>
 </html>
 ```
+
