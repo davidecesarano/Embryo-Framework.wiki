@@ -2,7 +2,36 @@ Il processo di _routing_ delle richieste è composto da una serie di operazioni 
 
 ### Definizione
 
-I _route_ dell'applicazione sono definiti nel file **app/core/App.php**. Per definire un _route_ si utilizza l'oggetto `$router`.
+I _routes_ dell'applicazione sono definiti nella classe `App` del file **app/core/App.php**. 
+
+```
+<?php namespace Core;
+
+    use Core\Config;
+    use Core\Router;
+    class App {
+
+        public function __construct(){
+
+            // configurazioni
+            new Config;
+
+            // router
+            $router = new Router;
+
+            // scrivere qui i routes dell'applicazione...
+
+            // esecuzione routes
+            $router->execute();
+
+        }
+
+    }
+
+?>
+```
+
+Per definire un _route_ si utilizza l'oggetto `$router`.
 
 Esempio di esecuzione di una _closure_:
 
