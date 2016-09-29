@@ -1,6 +1,6 @@
 Un modello fornisce i metodi di accesso ai dati utili dell'applicazione.
 
-I _models_ dell'applicazione sono contenuti nella directory **app/models**. All'interno di quest'ultima è possibile creare ulteriori sottocartelle corrispondenti ad altrettanto _namespace_ il quale deve necessariamente riflettere il percorso del file. Se, ad esempio, nella cartella app/models si crea una sottocartella Blog, il file Post.php del modello Post deve contenere il _namespace_ Models\Blog.
+I _models_ dell'applicazione sono contenuti nella directory **app/models**. All'interno di quest'ultima è possibile creare ulteriori sottocartelle secondo le specifiche dello standard .
 
 Un modello estende la classe `Model` di base.
 
@@ -31,7 +31,7 @@ E' buona prassi definire il nome della tabella del database MySQL in una proprie
 ?>
 ```
 
-Attraverso il metodo `__construct()` della classe `Core\Model` è possibile richiamare il metodo statico `database()` contenente un'istanza della classe `Helpers\Database`. Tale istanza potrà essere utilizzata in tutti i metodi del modello mediante l'utilizzo dell'oggetto `$this->db`.
+Attraverso il metodo `__construct()` del modello è possibile richiamare il metodo statico `database()` della classe `Core\Model` il quale restituisce un'istanza della classe `Helpers\Database`. Tale istanza potrà essere utilizzata in tutti i metodi del modello mediante l'utilizzo dell'oggetto `$this->db`.
 
 ```
 <?php namespace Models;
