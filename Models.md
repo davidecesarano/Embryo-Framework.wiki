@@ -23,7 +23,7 @@ E' buona prassi definire il nome della tabella del database MySQL in una proprie
     use Core\Model;
     class Page extends Model {
         
-        private $table = 'nome_tabella';
+        private $table = 'pages';
         
        //..
     }
@@ -39,7 +39,7 @@ Attraverso il metodo `__construct()` del modello è possibile ereditare il metod
     use Core\Model;
     class Page extends Model {
         
-        private $table = 'nome_tabella';
+        private $table = 'pages';
         
         public function __construct(){
             parent::database(DB_ENGINE, DB_HOST, DB_DATABASE, DB_USER, DB_PASS);
