@@ -23,8 +23,8 @@ Se si desidera assegnare un middleware a delle _routes_ è necessario definirlo 
 
 ```
 $this->middleware(array(
-    'Auth' => 'Auth',
-    'Token' => 'Token',
+    'Auth' => 'Auth@index',
+    'Token' => 'Token@index',
     ...
 ));
 ```
