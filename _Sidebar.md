@@ -10,8 +10,8 @@
 * [[Routing]]
 * [[Controllers]]
 * [[Models]]
-* [[Middleware]]
 * [[Views e Templating]]
+* [[Middleware]]
 
 # Helpers
 
