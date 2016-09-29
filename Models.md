@@ -1,4 +1,6 @@
-I _models_ sono contenuti nella directory **app/models**. All'interno di quest'ultima è possibile creare ulteriori sottocartelle corrispondenti ad altrettanto _namespace_.
+Un modello fornisce i metodi di accesso ai dati utili dell'applicazione.
+
+I _models_ dell'applicazione sono contenuti nella directory **app/models**. All'interno di quest'ultima è possibile creare ulteriori sottocartelle corrispondenti ad altrettanto _namespace_. Se, ad esempio, si volesse creare una cartella P
 
 Un modello estende la classe `Model` di base.
 
@@ -13,7 +15,7 @@ Un modello estende la classe `Model` di base.
 ?>
 ```
 
-La prima convenzione adottata riguarda una mappatura tra il nome del modello e il nome della tabella del database MySQL.
+E' buona prassi definire il nome della tabella del database MySQL in una proprietà privata della classe.
 
 ```
 <?php namespace Models;
@@ -29,7 +31,7 @@ La prima convenzione adottata riguarda una mappatura tra il nome del modello e i
 ?>
 ```
 
-La seconda convenzione è il richiamo, attraverso il metodo `__construct()` della classe genitore `Model`, del metodo statico `database()` contenente un'istanza della classe `Database` che si trova in **app/helpers/Database.php**.
+Attraverso il metodo `__construct()` della classe `Core\Model` è possibile richiamare il metodo statico `database()` contenente un'istanza della classe `Database`. Tale istanza potrà quindi essere utilizzata in tutti i metodi del modello mediante l'utilizzo dell'oggetto `$this->db`.
 
 ```
 <?php namespace Models;
@@ -48,7 +50,7 @@ La seconda convenzione è il richiamo, attraverso il metodo `__construct()` dell
 ?>
 ```
 
-I metodi di un modello sono utilizzati per ottenere e restituire dati al _controller_.
+I metodi di un modello sono utilizzati per ottenere e restituire dati al _controller_. Per eseguire delle operazioni sul database MySQL è possibile utilizzare le funzionalità messe a disposizione dalla classe `Helpers\Database`.
 
 ```
 $this->db->query("SELECT * FROM $this->table WHERE id = :id")->values(array('id' => $id))->getSingle();
