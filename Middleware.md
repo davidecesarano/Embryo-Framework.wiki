@@ -2,6 +2,19 @@ I middleware rappresentano dei componenti della applicazione web che fungono da 
 
 `$router->get('admin', ['middleware' => 'Auth', 'Admin@index']);`
 
-## 1 - Definizione
-
 I middleware dell'applicazione sono contenuti nella directory **app/middleware**. 
+
+```
+<?php namespace Middleware;
+
+    use Helpers\Session;
+    class Auth {
+
+        public function index(){
+            return (Session::get('logged') ? true : false;
+        }
+
+    }
+
+?>
+```
