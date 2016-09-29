@@ -38,25 +38,6 @@ Attraverso il metodo `__construct()` del modello è possibile ereditare il metod
 
     use Core\Model;
     class Page extends Model {
-        
-        private $table = 'pages';
-        
-        public function __construct(){
-            parent::database(DB_ENGINE, DB_HOST, DB_DATABASE, DB_USER, DB_PASS);
-        }
-
-    }
-
-?>
-```
-
-I metodi di un modello sono utilizzati per ottenere e restituire dati al _controller_. Per eseguire delle operazioni sul database MySQL è possibile utilizzare le funzionalità messe a disposizione dalla classe `Helpers\Database`.
-
-```
-<?php namespace Models;
-
-    use Core\Model;
-    class Page extends Model {
 
         private $table = 'pages';
 
