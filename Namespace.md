@@ -1,0 +1,1 @@
+> Come descritto nel manuale di PHP, si può pensare ai namespace come directory del sistema operativo che dividono i file; due file con lo stesso nome possono esistere in directory separate. Allo stesso modo, due classi PHP con lo stesso nome possono esistere in namespace PHP separati. È così semplice.
