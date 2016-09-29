@@ -2,7 +2,7 @@ I _route_ dell'applicazione sono definiti nel file **app/core/App.php**.
 
 ## 1 - Definizione
 
-Per definire un _route_ si utilizza l'oggetto `$router`. L'URI del route può invocare un _controller_ o una _closure_.
+Il processo di _routing_ delle richieste è composto da una serie di operazioni che permettono ad Embryo di interpretare una richiesta HTTP in modo da associarvi l'esecuzione di una _closure_ o di un _controller_. Per definire un _route_ si utilizza l'oggetto `$router`.
 
 ### Closure
 
@@ -18,11 +18,11 @@ $router->get('foo', function(){
 
 ## 2 - Metodi
 
-Il router consente identificare non solo la URI ma anche il metodo che il client deve utilizzare per poter eseguire la richiesta. I metodi sono cinque: `get()`, `post()`, `ajaxGet()`, `ajaxPost()`, `any()`.
+Il _router_ consente identificare non solo la URI ma anche il metodo che il client deve utilizzare per poter eseguire la richiesta. I metodi sono cinque: `get()`, `post()`, `ajaxGet()`, `ajaxPost()`, `any()`.
 
 ## 3 - Parametri
 
-Le URI dei routes possono contenere dei parametri che possono essere passati dinamicamente al _controller_ o alla _closure_. I filtri sono due:
+Le URI dei _routes_ possono contenere dei parametri che possono essere passati dinamicamente al _controller_ o alla _closure_. I parametri sono due:
 
 1. **:url** - Consentito l'utilizzo di lettere, numeri e alcuni caratteri speciali. 
 2. **:id** - Consentito l'utilizzo di soli numeri interi.
@@ -48,7 +48,7 @@ public function viewById($id){
 
 ### Più parametri
 
-E' possibile utilizzare più parametri per un solo route.
+E' possibile utilizzare più parametri per un solo _route_.
 
 ```
 $router->get('post/:id/comments/:url', function($id, $url){
@@ -58,7 +58,7 @@ $router->get('post/:id/comments/:url', function($id, $url){
 
 ## 4 - Middleware
 
-E' possibile assegnare uno o più middleware ad un route.
+E' possibile assegnare uno o più middleware ad un _route_.
 
 ### Closure
 
@@ -78,7 +78,7 @@ $router->get('foo', ['middleware' => 'Test', function(){
 
 ## 5 - Gruppi
 
-Il metodo `$router->group()` consente di impostare un **prefisso** e, eventualmente, uno o più **middleware** comuni a più route.
+Il metodo `$router->group()` consente di impostare un **prefisso** e, eventualmente, uno o più **middleware** comuni a più _route_.
 
 ### Prefisso
 
@@ -99,7 +99,7 @@ $router->group('prefix', ['middleware' => 'Test'], function() use($router){
 });
 ```
 
-E' possible aggiungere al middleware di gruppo uno o più middleware del route singolo.
+E' possible aggiungere al middleware di gruppo uno o più middleware del _route_ singolo.
 
 ```
 $router->group('prefix', ['middleware' => 'Test'], function() use($router){
