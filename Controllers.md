@@ -6,7 +6,7 @@ Un _controller_ è una semplice classe che presenta diversi metodi pubblici. Cia
 
 I _controllers_ dell'applicazione sono contenuti nella directory **app/controllers**. In quest'ultima è possibile creare ulteriori sottocartelle secondo le specifiche dello standard [PSR-4](https://github.com/davidecesarano/Embryo-Framework/wiki/Namespace).
 
-Un _controller_ estende la classe `Controller` di base. 
+Un _controller_ estende la classe `Core\Controller` di base. 
 
 ```
 <?php namespace Controllers;
