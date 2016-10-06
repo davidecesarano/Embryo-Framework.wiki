@@ -25,7 +25,7 @@ E' buona prassi definire il nome della tabella del database MySQL in una proprie
         
         private $table = 'pages';
         
-       //...
+        //...
 
     }
 
@@ -37,6 +37,7 @@ Attraverso il metodo `__construct()` del modello è possibile ereditare il metod
 ```
 <?php namespace Models;
 
+    use Core\Config;
     use Core\Model;
     class Page extends Model {
 
