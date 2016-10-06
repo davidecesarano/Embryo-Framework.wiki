@@ -1,44 +1,17 @@
-Le configurazioni dell'applicazione sono contenute nella classe `Config` del file **app/core/Config.php**.
-
-Ad eccezione delle configurazioni del database (definite in delle costanti), i restanti contesti dell'applicazione sono definiti mediante il metodo `set()` della classe `Config`. Tale metodo, utile se si utilizza la versione CMS del _framework_, consente la modifica delle configurazioni mediante l'utilizzo di una _dashboard_. Nella versione _Basic_ il metodo restituirà una costante.
-
-### Database
+Le configurazioni dell'applicazione sono contenute nel file **app/core/Config.php** e sono definite dalla classe `Core\Config`.
 
 ```
-define('DB_ENGINE', '');
-define('DB_HOST', '');				
-define('DB_DATABASE', '');
-define('DB_USER', '');
-define('DB_PASS', '');
-```
+<?php
 
-### Tema
+    use Core\Config;
 
-```
-$this->set('THEME_NAME', 'default');
-```
+    // Database
+    Config::set('database', array(
+        'engine' => 'mysql',
+        'host' => 'localhost',
+        'name' => 'name_db',
+        'user' => 'root',
+        'password' => ''
+    ));
 
-### E-Mail
-
-```
-$this->set('EMAIL_HOST', '');		
-$this->set('EMAIL_PORT', '');
-$this->set('EMAIL_USERNAME', '');
-$this->set('EMAIL_PASSWORD', '');
-```
-
-### SEO
-
-```
-$this->set('SEO_TITLE', '');
-$this->set('SEO_KEYWORDS', '');
-$this->set('SEO_DESCRIPTION', '');
-```
-
-### Google Analytics
-
-```
-$this->set('GA_PROFILE_ID', '');
-$this->set('GA_SERVICE_ACCOUNT', '');
-$this->set('GA_SERVICE_KEY', '');
 ```
