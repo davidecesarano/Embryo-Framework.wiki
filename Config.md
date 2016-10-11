@@ -1,4 +1,8 @@
-Le configurazioni dell'applicazione sono contenute nel file **app/core/Config.php** e sono definite dalla classe `Core\Config`.
+Le configurazioni dell'applicazione sono contenute nella cartella **app/config** e sono definite dalla classe `Core\Config` attraverso il metodo statico `set()`.
+
+### Database
+
+I database sono definiti nel file **app/config/Database.php**.
 
 ```
 <?php
@@ -7,11 +11,20 @@ Le configurazioni dell'applicazione sono contenute nel file **app/core/Config.ph
 
     // Database
     Config::set('database', array(
-        'engine' => 'mysql',
-        'host' => 'localhost',
-        'name' => 'name_db',
-        'user' => 'root',
-        'password' => ''
+        'db_1' => array(
+            'engine' => 'mysql',
+            'host' => '',
+            'name' => '',
+            'user' => '',
+            'password' => ''
+        ),
+        'db_2' => array(
+            'engine' => 'mysql',
+            'host' => '',
+            'name' => '',
+            'user' => '',
+            'password' => ''
+        )
     ));
 
 ```
