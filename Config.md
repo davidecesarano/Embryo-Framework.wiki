@@ -1,6 +1,6 @@
 Le configurazioni dell'applicazione sono contenute nella cartella **app/config** e sono definite dalla classe `Core\Config` attraverso il metodo statico `set()`. Esse possono essere invocate mediante il metodo `get()` della medesima classe.
 
-`Config::get('app', 'template.public')`
+`Config::get('app', 'template.public');`
 
 ### Database
 
