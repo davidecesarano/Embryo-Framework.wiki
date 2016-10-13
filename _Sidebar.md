@@ -6,7 +6,7 @@
 
 # Le Basi
 
-* [[Config]]
+* [[Configurazioni]]
 * [[Routing]]
 * [[Controllers]]
 * [[Models]]
