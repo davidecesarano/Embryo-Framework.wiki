@@ -1,6 +1,4 @@
-Le configurazioni dell'applicazione sono contenute nella cartella **app/config** e sono definite dalla classe `Core\Config` attraverso il metodo statico `set()`. Esse possono essere invocate mediante il metodo `get()` della medesima classe.
-
-`Config::get('app', 'template.public');`
+Le configurazioni dell'applicazione sono contenute nella cartella **app/config** e sono definite dalla classe `Core\Config` attraverso il metodo statico `set()`.
 
 ### Applicazione
 
@@ -53,3 +51,8 @@ I database sono definiti nel file **app/config/Database.php**.
     ));
 
 ```
+
+### a
+Le configurazioni possono essere invocate mediante il metodo `get()` della classe Core\Config.
+
+`Config::get('app');`
