@@ -44,7 +44,7 @@ Attraverso il metodo `__construct()` del modello è possibile ereditare il metod
         private $table = 'pages';
 
         public function __construct(){
-            parent::database(DB_ENGINE, DB_HOST, DB_DATABASE, DB_USER, DB_PASS);
+            parent::database(Config::get('database', 'local'));
         }
         
         public function viewById($id){
