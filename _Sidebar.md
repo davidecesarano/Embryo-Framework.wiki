@@ -10,9 +10,18 @@
 * [[Routing]]
 * [[Controllers]]
 * [[Models]]
-* [[Views e Templating]]
-* [[Middleware]]
+* [[Views]]
+* [[Middlewares]]
 * [[Gestione degli Errori]]
+
+# Template
+* Temi
+* Componenti
+* Variabili
+* Meta Tag
+* Assets
+* Sidebars
+* Widgets
 
 # Helpers
 
