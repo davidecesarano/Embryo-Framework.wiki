@@ -4,7 +4,7 @@ Il processo di _routing_ delle richieste è composto da una serie di operazioni 
 
 I _routes_ dell'applicazione sono definiti nel file **app/core/Routes.php**. 
 
-```
+```php
 <?php
 
     use Core\Router;
@@ -24,7 +24,7 @@ Per definire un _route_ si utilizza l'oggetto `$router`.
 
 Esempio di esecuzione di una _closure_:
 
-```
+```php
 $router->get('foo', function(){
     echo 'Hello World!';
 });
@@ -47,7 +47,7 @@ Le URI dei _routes_ possono contenere dei parametri che possono essere passati d
 
 Esempio di esecuzione di una _closure_:
 
-```
+```php
 $router->get('page/:id', function($id){
     echo $id;
 });
@@ -58,7 +58,7 @@ Esempio di esecuzione di un _controller_:
 
 Il parametro, in questo caso, può essere richiamato nel metodo `viewById()` del _controller_ Page.
 
-```
+```php
 public function viewById($id){
     echo $id;
 }
@@ -66,7 +66,7 @@ public function viewById($id){
 
 E' possibile utilizzare più parametri per un solo _route_.
 
-```
+```php
 $router->get('post/:id/comments/:url', function($id, $url){
     // ...
 });
@@ -78,7 +78,7 @@ E' possibile assegnare uno o più middleware ad un _route_.
 
 Esempio di esecuzione di una _closure_:
 
-```
+```php
 $router->get('foo', ['middleware' => 'Test', function(){
     //...
 }]);
@@ -86,7 +86,7 @@ $router->get('foo', ['middleware' => 'Test', function(){
 
 Esempio di esecuzione di un _controller_:
 
-`$router->get('foo', ['middleware' => 'Test', 'Foo@index']);`
+`php $router->get('foo', ['middleware' => 'Test', 'Foo@index']);`
 
 Esempio di utilizzo con più middleware:
 
@@ -98,7 +98,7 @@ Il metodo `$router->group()` consente di impostare un **prefisso** e, eventualme
 
 Esempio di utilizzo di un prefisso:
 
-```
+```php
 $router->group('prefix', function() use($router){
     $router->get('foo', 'Test@foo');
     $router->get('foo-2', function(){
@@ -109,7 +109,7 @@ $router->group('prefix', function() use($router){
 
 Esempio di utilizzo di un middleware:
 
-```
+```php
 $router->group('prefix', ['middleware' => 'Test'], function() use($router){
     $router->get('foo', 'Test@foo');
 });
@@ -117,7 +117,7 @@ $router->group('prefix', ['middleware' => 'Test'], function() use($router){
 
 E' possible aggiungere al middleware di gruppo uno o più middleware del _route_ singolo.
 
-```
+```php
 $router->group('prefix', ['middleware' => 'Test'], function() use($router){
     $router->get('foo', ['middleware' => 'Test.Two', 'Test@foo']);
 });
