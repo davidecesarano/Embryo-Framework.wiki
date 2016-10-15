@@ -4,7 +4,7 @@ Le configurazioni dell'applicazione sono contenute nella cartella **app/config**
 
 Le configurazioni generali dell'applicazioni sono definite nel file **app/config/App.php**.
 
-```
+```php
 <?php
 
     use Core\Config;
