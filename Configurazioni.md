@@ -10,16 +10,25 @@ Le configurazioni generali dell'applicazioni sono definite nel file **app/config
     use Core\Config;
 
     Config::set('app', array(
+       
+        /**
+         * Template
+         */
         'template' => array(
             'public' => 'default',
             'admin' => 'default'
         ),
+
+        /**
+         * Meta-tag
+         */
         'meta' => array(
             'title' => 'mysql',
             'keywords' => '',
             'description' => '',
             //...
-        )
+        ),
+
     ));
 
 ```
@@ -28,7 +37,7 @@ Le configurazioni generali dell'applicazioni sono definite nel file **app/config
 
 I database sono definiti nel file **app/config/Database.php**.
 
-```
+```php
 <?php
 
     use Core\Config;
