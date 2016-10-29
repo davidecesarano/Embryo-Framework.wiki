@@ -3,7 +3,7 @@ Embryo è un framework MVC per lo sviluppo di applicazioni web in PHP.
 
 ### Requisiti
 Per eseguire _web application_ scritte con Embryo, è necessario disporre di:
-* **Apache HTTP Server*
+* **Apache HTTP Server**
 * **PHP 5.4 o superiore** 
 * Modulo **mod_rewrite** attivo. 
 
