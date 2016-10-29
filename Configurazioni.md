@@ -5,7 +5,6 @@ Le configurazioni dell'applicazione sono contenute nella cartella **app/config**
 Le configurazioni generali dell'applicazioni sono definite nel file **app/config/App.php**.
 
 ```php
-
     use Core\Config;
     
     Config::set('app', array(
@@ -63,26 +62,37 @@ Le configurazioni generali dell'applicazioni sono definite nel file **app/config
 I database sono definiti nel file **app/config/Database.php**.
 
 ```php
-
     use Core\Config;
 
     Config::set('database', array(
-        'db_1' => array(
+        
+        'localhost' => array(
             'engine' => 'mysql',
-            'host' => '',
-            'name' => '',
-            'user' => '',
-            'password' => ''
-        ),
-        'db_2' => array(
-            'engine' => 'mysql',
-            'host' => '',
+            'host' => 'localhost',
             'name' => '',
             'user' => '',
             'password' => ''
         )
     ));
 
+```
+
+### E-Mail
+Gli account per l'invio di e-mail sono definiti nel file **app/config/Email.php**.
+
+```php
+    use Core\Config;
+    
+    Config::set('email', array(
+        
+        'administrator' => array(
+            'host'     => '',
+            'port'     => '',
+            'username' => '',
+            'password' => ''
+        )
+        
+    ));
 ```
 
 ### a
