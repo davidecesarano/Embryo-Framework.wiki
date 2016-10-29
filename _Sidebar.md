@@ -1,6 +1,6 @@
-# Introduzione
+# Panoramica
 
-* [[Home]]
+* [[Introduzione]]
 * [[Directory]]
 * [[Namespace]]
 
