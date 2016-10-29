@@ -67,10 +67,10 @@ I database sono definiti nel file **app/config/Database.php**.
     Config::set('database', array(
         
         'localhost' => array(
-            'engine' => 'mysql',
-            'host' => 'localhost',
-            'name' => '',
-            'user' => '',
+            'engine'   => 'mysql',
+            'host'     => 'localhost',
+            'name'     => '',
+            'user'     => '',
             'password' => ''
         )
     ));
@@ -94,6 +94,21 @@ Gli account per l'invio di e-mail sono definiti nel file **app/config/Email.php*
         
     ));
 ```
+
+### Middleware
+I _middleware_ sono definiti nel file **app/config/Middlewares.php**.
+
+```php
+   use Core\Config;
+    
+    Config::set('middlewares', array(
+        'Auth' => 'Auth@index'
+    ));
+```
+
+### Alias
+
+### Widget
 
 ### a
 Le configurazioni possono essere invocate mediante il metodo `get()` della classe Core\Config.
