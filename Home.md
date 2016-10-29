@@ -16,4 +16,4 @@ L'installazione di Embryo si sviluppa nei seguenti passi:
 ### Documentazione
 
 * Introduzione
-* * [[Home]]
+* * h
