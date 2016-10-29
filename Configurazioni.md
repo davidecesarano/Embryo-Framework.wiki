@@ -5,32 +5,57 @@ Le configurazioni dell'applicazione sono contenute nella cartella **app/config**
 Le configurazioni generali dell'applicazioni sono definite nel file **app/config/App.php**.
 
 ```php
-<?php
 
     use Core\Config;
-
+    
     Config::set('app', array(
-       
+        
         /**
-         * Template
+         * Temi
          */
         'template' => array(
             'public' => 'default',
-            'admin' => 'default'
+            'admin'  => 'default'
         ),
-
+        
         /**
-         * Meta-tag
+         * Meta tag
          */
         'meta' => array(
-            'title' => 'mysql',
-            'keywords' => '',
+            'title'       => 'Embryo',
+            'keywords'    => '',
             'description' => '',
-            //...
+            'language'    => 'it',
+            'charset'     => 'utf-8',
+            'robots'      => 'index, follow',
+            'author'      => ''
         ),
-
+        
+        /**
+         * Timezone
+         */
+        'timezone' => 'Europe/Rome',
+        
+        /**
+         * Debug
+         */
+        'debug' => 'development',
+        
+        /**
+         * Errori
+         */
+        'errors' => array(
+            'email'    => false,
+            'email_to' => '',
+            'display'  => true
+        ),
+        
+        /**
+         * Modalità "in manutenzione"
+         */
+        'maintenance' => 0
+        
     ));
-
 ```
 
 ### Database
@@ -38,7 +63,6 @@ Le configurazioni generali dell'applicazioni sono definite nel file **app/config
 I database sono definiti nel file **app/config/Database.php**.
 
 ```php
-<?php
 
     use Core\Config;
 
