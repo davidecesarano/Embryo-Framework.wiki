@@ -13,7 +13,7 @@ public function viewById($id){
 
 Attraverso l'oggetto `$this->view` è possibile definire delle variabili visualizzabili nel template.
 
-```
+```php
 public function viewById($id){
 
     //...
@@ -25,7 +25,7 @@ public function viewById($id){
 
 La variabile `$title` potrà essere utilizzata nel file **page.php** in questo modo:
 
-```
+```html
 <html>
     <head>
         <title><?php echo $title; ?></title>
