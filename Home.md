@@ -16,4 +16,8 @@ L'installazione di Embryo si sviluppa nei seguenti passi:
 ### Documentazione
 
 * Introduzione
-* * h
+    * [[Installazione]]
+    * [[Directory]]
+    * [[Namespace]]
+* Le Basi
+    * [[Configurazioni]]
