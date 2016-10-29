@@ -2,11 +2,9 @@ Il processo di _routing_ delle richieste è composto da una serie di operazioni 
 
 ### Definizione
 
-I _routes_ dell'applicazione sono definiti nel file **app/core/Routes.php**. 
+I _routes_ dell'applicazione sono definiti nel file **app/Routes.php**. 
 
 ```php
-<?php
-
     use Core\Router;
 
     // router
