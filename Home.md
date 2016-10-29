@@ -19,9 +19,14 @@ L'installazione di Embryo si sviluppa nei seguenti passi:
 
 ### Documentazione
 
-* Introduzione
-    * [[Installazione]]
+* **Introduzione**
+    * [Installazione](https://github.com/davidecesarano/Embryo-Framework/wiki)
     * [[Directory]]
     * [[Namespace]]
-* Le Basi
+* **Le Basi**
     * [[Configurazioni]]
+    * [[Routing]]
+    * [[Controllers]]
+    * [[Models]]
+    * [[Views]]
+    * [[Middlewares]]
