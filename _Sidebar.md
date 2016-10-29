@@ -1,5 +1,6 @@
 # Introduzione
 
+* [[Home]]
 * [[Installazione]]
 * [[Directory]]
 * [[Namespace]]
