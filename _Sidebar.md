@@ -1,6 +1,6 @@
 # Instroduzione
 
-* [Installazione]
+* [Installazione](https://github.com/davidecesarano/Embryo-Framework/wiki)
 * [[Directory]]
 * [[Namespace]]
 
