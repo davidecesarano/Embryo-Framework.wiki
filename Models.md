@@ -4,10 +4,11 @@ I _models_ dell'applicazione sono contenuti nella directory **app/models**. In q
 
 Un modello estende la classe `Core\Model` di base.
 
-```
+```php
 <?php namespace Models;
 
     use Core\Model;
+
     class Page extends Model {
         //...
     }
@@ -17,10 +18,11 @@ Un modello estende la classe `Core\Model` di base.
 
 E' buona prassi definire il nome della tabella del database MySQL in una proprietà privata della classe.
 
-```
+```php
 <?php namespace Models;
 
     use Core\Model;
+
     class Page extends Model {
         
         private $table = 'pages';
@@ -34,11 +36,12 @@ E' buona prassi definire il nome della tabella del database MySQL in una proprie
 
 Attraverso il metodo `__construct()` del modello è possibile ereditare il metodo statico `database()` della classe `Core\Model` il quale restituisce un'istanza della classe `Helpers\Database`. Tale istanza potrà essere utilizzata in tutti i metodi del modello mediante l'utilizzo dell'oggetto `$db`.
 
-```
+```php
 <?php namespace Models;
 
     use Core\Config;
     use Core\Model;
+
     class Page extends Model {
 
         private $table = 'pages';
