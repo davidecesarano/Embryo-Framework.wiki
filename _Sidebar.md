@@ -3,6 +3,7 @@
 * [Installazione](https://github.com/davidecesarano/Embryo-Framework/wiki)
 * [[Directory]]
 * [[Namespace]]
+* [[Workflow tipico]]
 
 # Le Basi
 
