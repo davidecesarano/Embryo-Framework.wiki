@@ -26,7 +26,7 @@ Attraverso il metodo `__construct()` del _controller_ è possibile ereditare dal
 * il metodo `loadError404()` per generare un errore 404;
 * l'oggetto `$view` per passare delle variabili utilizzabili nel template.
 
-Si prenda ad esempio al seguente _controller_:
+Si prenda ad esempio il seguente caso. Nel file **app/Routes.php** definiamo il _route_ `$router->get('page/:id', 'Page@viewById');`. Digitando l'url **www.mywebsite.com/page/1** stiamo chiedendo al sistema di invocare il metodo `viewById` del _controller_ `Page`. 
 
 ```php
 <?php namespace Controllers;
@@ -52,7 +52,36 @@ Si prenda ad esempio al seguente _controller_:
 ?>
 ```
 
-Il metodo `viewById` richiama il modello `page`. Il metodo `loadModel('page')` genera un oggetto con il nome del modello `page_model`. Attraverso l'oggetto è possibile richiamare il metodo `viewById` della classe del modello `Page`. Questo inietterà nell'oggetto `$this->view->page` le informazioni desiderate che potranno essere utilizzate nel file **page.php** del template.
+Il metodo `viewById` richiama il modello `page` attraverso il metodo `loadModel`, il quale definirà un oggetto con il nome del modello (`page_model`).
+
+```php
+<?php namespace Models;
+
+    use Core\Config;
+    use Core\Model;
+
+    class Page extends Model {
+        
+        private $table = 'pages';
+                
+        public function __construct(){
+            parent::database(Config::get('database', 'local'));
+        }
+        
+        public function viewById($id){
+            return $this->db->query("
+                SELECT *
+                FROM $this->table
+                WHERE id = :id
+            ")->values(array(
+                'id' => $id
+            ))->getArray();
+        }
+        
+    }
+```
+
+Attraverso l'oggetto è possibile richiamare il metodo `viewById` della classe del modello `Page` il quale inietterà nella variabile `page` dell'oggetto `$view` le informazioni da utilizzare nel file **page.php** del template.
 
 ```html
 <html>
