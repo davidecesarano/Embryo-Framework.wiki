@@ -6,7 +6,7 @@ Le configurazioni dell'applicazione sono contenute nella cartella **app/config**
  
 ### Applicazione
 
-Le configurazioni generali dell'applicazioni sono definite nel file **app/config/App.php**.
+Le configurazioni generali dell'applicazione sono definite nel file **app/config/App.php**.
 
 ```php
     use Core\Config;
@@ -78,7 +78,6 @@ I database sono definiti nel file **app/config/Database.php**.
             'password' => ''
         )
     ));
-
 ```
 
 ### E-Mail
@@ -99,7 +98,7 @@ Gli account per l'invio di e-mail sono definiti nel file **app/config/Email.php*
     ));
 ```
 
-### Middleware
+### Middlewares
 I _middleware_ sono definiti nel file **app/config/Middlewares.php**.
 
 ```php
@@ -111,10 +110,45 @@ I _middleware_ sono definiti nel file **app/config/Middlewares.php**.
 ```
 
 ### Alias
+L'alias delle dipendenze e di alcune classi helpers sono definite nel file **app/config/Alias.php**. 
 
-### Widget
+```php
+    use Core\Config;
+    
+    Config::set('alias', array(
+        
+        /**
+         * Assets delle dipendenze
+         */
+        'assets' => array(
+            'bootstrap'   => 'bootstrap',
+            'datatables'  => 'datatables/media',
+            'fontawesome' => 'font-awesome',
+            'jquery'      => 'jquery'
+        ),
+        
+        /**
+         * Helpers
+         */
+        'helpers' => array(
+            'Asset'   => 'Helpers\Asset',
+            'Date'    => 'Helpers\Date',
+            'Session' => 'Helpers\Session',
+            'Text'    => 'Helpers\Text',
+            'Token'   => 'Helpers\Token',
+            'Widget'  => 'Helpers\Widget'
+        )
+    
+    ));
+```
 
-### a
-Le configurazioni possono essere invocate mediante il metodo `get()` della classe Core\Config.
+### Widgets
+I _widget_ sono definiti nel file **app/config/Widgets**.
 
-`Config::get('app');`
+```php
+     use Core\Config;
+    
+    Config::set('widgets', array(
+        '\\Controllers\\Widgets\\Page'
+    ));
+```
