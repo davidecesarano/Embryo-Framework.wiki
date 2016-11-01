@@ -15,5 +15,3 @@ La struttura di un progetto Embryo è la seguente:
 | public          | Contiene tutte le risorse pubbliche dell'applicazione.                                                                               |
 | public/uploads  | Contiene tutte le risorse dinamiche (immagini, documenti, video, archivi, ecc.) dell'applicazione.                                   |
 | vendor          | Contiene tutte le dipendenze.                                                                                                        |
-
-## 2 - Permessi
