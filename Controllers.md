@@ -26,7 +26,8 @@ Attraverso il metodo `__construct()` del _controller_ è possibile ereditare dal
 * il metodo `loadError404()` per generare un errore 404;
 * l'oggetto `$view` per passare delle variabili utilizzabili nel template.
 
-Si prenda ad esempio il seguente caso. Nel file **app/Routes.php** definiamo il _route_ `$router->get('page/:id', 'Page@viewById');`. Digitando l'url **www.mywebsite.com/page/1** stiamo chiedendo al sistema di invocare il metodo `viewById` del _controller_ `Page`. 
+### Esempio
+Supponiamo di voler estrapolare da un database MySQL le informazioni relative ad una pagina attraverso il suo id (nel nostro caso con valore 1). L'utente, dunque, esegue una richiesta all'URL _http://www.example.com/page/1_. Nel file **app/Routes.php** definiamo il _route_ `$router->get('page/:id', 'Page@viewById');`. Digitando l'url **www.mywebsite.com/page/1** stiamo chiedendo al sistema di invocare il metodo `viewById` del _controller_ `Page`. 
 
 ```php
 <?php namespace Controllers;
