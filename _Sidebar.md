@@ -1,7 +1,7 @@
 # Introduzione
 
 * [[Home]]
-* Requisiti
+* [[Requisiti]]
 * [[Installazione]]
 * [[Directory]]
 * [[Namespace]]
