@@ -1,4 +1,3 @@
-### Installazione
 L'installazione di Embryo si sviluppa nei seguenti passi:
 
 1. [Scaricare il framework](https://github.com/davidecesarano/Embryo-Framework/archive/master.zip).
