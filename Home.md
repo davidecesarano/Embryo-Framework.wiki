@@ -1,7 +1,8 @@
 ###Introduzione
-* [Installazione](https://github.com/davidecesarano/Embryo-Framework/wiki)
+* [Home](https://github.com/davidecesarano/Embryo-Framework/wiki)
 * [[Directory]]
 * [[Namespace]]
+* [[Workflow tipico]]
 
 ###Le Basi
 * [[Configurazioni]]
