@@ -1,6 +1,7 @@
 # Introduzione
 
-* [Requisiti](https://github.com/davidecesarano/Embryo-Framework/wiki)
+* [[Home]]
+* Requisiti
 * [[Installazione]]
 * [[Directory]]
 * [[Namespace]]
