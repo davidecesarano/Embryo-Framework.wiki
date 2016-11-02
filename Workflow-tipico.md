@@ -10,6 +10,6 @@ Il seguente diagramma mostra il _workflow_ (flusso di lavoro) tipico di un'appli
 6. Le interrogazioni al database MySQL avvengono mediante l'estensione **PDO** di PHP.
 7. L'_action_ del _controller_ inietta le informazioni del modello in un oggetto utilizzabile in un file del template.
 8. La produzione della _view_ viene incorporata in un _layout_.
-9. La _view_ potrebbe anche eseguire, se richiesto, dei _widget_.
+9. La _view_ potrebbe eseguire, se richiesto, dei _widget_.
 10. L'_action_ completa le operazioni utili per produrre una risposta all'utente.
 11. L'utente visualizza il risultato delle operazioni.
