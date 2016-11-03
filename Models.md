@@ -51,7 +51,7 @@ Attraverso il metodo `__construct()` del modello è possibile ereditare il metod
         }
         
         public function viewById($id){
-            return $this->db->query("SELECT * FROM $this->table WHERE id = :id")->values(array('id' => $id))->getSingle();
+            return $this->db->query("SELECT * FROM $this->table WHERE id = :id")->value('id', $id)->single();
         }
 
     }
