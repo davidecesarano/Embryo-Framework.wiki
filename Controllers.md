@@ -93,7 +93,7 @@ Attraverso l'oggetto è possibile richiamare il metodo `viewById` della classe d
     </head>
     <body>
         <div id="content">
-            <h1><?php echo $page->title; ?>
+            <h1><?php echo $page->title; ?></h1>
             <?php echo $page->content; ?>
         </div>
     </body>
