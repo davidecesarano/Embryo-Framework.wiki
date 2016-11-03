@@ -74,9 +74,9 @@ Il metodo `viewById` richiama il modello `page` attraverso il metodo `loadModel`
                 SELECT *
                 FROM $this->table
                 WHERE id = :id
-            ")->values(array(
-                'id' => $id
-            ))->getArray();
+            ")->value(
+                'id', $id
+            )->all();
         }
         
     }
