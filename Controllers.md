@@ -70,6 +70,7 @@ Il metodo `viewById` richiama il modello `page` attraverso il metodo `loadModel`
         }
         
         public function viewById($id){
+            
             return $this->db->query("
                 SELECT *
                 FROM $this->table
@@ -77,6 +78,7 @@ Il metodo `viewById` richiama il modello `page` attraverso il metodo `loadModel`
             ")->value(
                 'id', $id
             )->all();
+
         }
         
     }
