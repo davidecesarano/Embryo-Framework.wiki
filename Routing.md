@@ -20,17 +20,15 @@ I _routes_ dell'applicazione sono definiti nel file **app/Routes.php**.
 
 Per definire un _route_ si utilizza l'oggetto `$router`.
 
-Esempio di esecuzione di una _closure_:
-
 ```php
+// esempio di esecuzione di una closure
 $router->get('foo', function(){
     echo 'Hello World!';
 });
+
+// esempio di esecuzione di un controller:
+$router->get('pages', 'Page@listAll');
 ```
-
-Esempio di esecuzione di un _controller_:
-
-`$router->get('pages', 'Page@listAll');`
 
 ### Metodi
 
