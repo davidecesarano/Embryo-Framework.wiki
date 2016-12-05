@@ -1,8 +1,15 @@
 Le configurazioni dell'applicazione sono contenute nella cartella **app/config** e sono definite dalla classe `Core\Config` attraverso il metodo statico `set()`. Esse possono essere invocate attraverso il metodo statico `get()` e possono richiamare tre livelli di configurazione:
 
-1. `Config::get('app')` per invocare tutte le configurazioni di _app_.
-2. `Config::get('app', 'template')` per invocare la configurazione _template_ di _app_.
-3. `Config::get('app', 'template.public')` per invocare l'impostazione _public_ della configurazione _template_ di _app_.
+```php
+// invocare una configurazione di primo livello
+$config = Config::get('app');
+
+// invocare una configurazione di secondo livello
+$config = Config::get('app', 'template');
+
+// invocare una configurazione di terzo livello
+$config = Config::get('app', 'template.public');
+```
  
 ### Applicazione
 
