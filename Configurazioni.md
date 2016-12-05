@@ -9,6 +9,8 @@
 * Alias
 * Api
 
+***
+
 ### Introduzione
 
 Le configurazioni dell'applicazione sono contenute nella cartella **app/config** e sono definite dalla classe `Core\Config` attraverso il metodo statico `set()`. Esse possono essere invocate attraverso il metodo statico `get()` e possono richiamare tre livelli di configurazione:
