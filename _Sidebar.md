@@ -29,17 +29,15 @@
 # Helpers
 
 * ArrObj
-* Asset
 * Csv
 * Curl
 * Database
 * Date
+* Directory
 * File
-* Hash
 * Image
 * Mail
 * Request
-* Result
 * Session
 * Token
 * Validation
