@@ -15,7 +15,8 @@
 * [[Models]]
 * [[Views]]
 * [[Middlewares]]
-* [[Gestione degli Errori]]
+* [[Errori]]
+* [[Sessioni]]
 
 # Template
 * Temi
