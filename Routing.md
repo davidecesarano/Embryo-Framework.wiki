@@ -40,6 +40,19 @@ $router->get('pages', 'Page@listAll');
 
 Il _router_ consente di identificare non solo la URI ma anche il metodo che il client deve utilizzare per poter eseguire la richiesta. I metodi sono cinque: `get()`, `post()`, `ajaxGet()`, `ajaxPost()`, `any()`.
 
+```php
+// $_SERVER["REQUEST_METHOD"] == GET
+$router->get('foo', function(){
+    echo 'Hello World!';
+});
+
+// $_SERVER["REQUEST_METHOD"] == POST
+$router->get('contact', 'Contact@send');
+
+// $_SERVER["REQUEST_METHOD"] == GET && $_SERVER['HTTP_X_REQUESTED_WITH'] == xmlhttprequest
+$router->ajaxGet('contact', 'Contact@send');
+```
+
 ### Parametri
 
 Le URI dei _routes_ possono contenere dei parametri che possono essere passati dinamicamente al _controller_ o alla _closure_. I parametri sono due:
