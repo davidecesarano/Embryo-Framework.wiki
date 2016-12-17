@@ -18,15 +18,6 @@
 * [[Errori]]
 * [[Sessioni]]
 
-# Template
-* Temi
-* Componenti
-* Variabili
-* Meta Tag
-* Assets
-* Sidebars
-* Widgets
-
 # Helpers
 
 * ArrObj
