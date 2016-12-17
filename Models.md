@@ -1,5 +1,6 @@
 * Definizione
 * Collegamento alla tabella del database
+* Connessione al database
 * Caricare uno o più modelli in un altro modello
 
 
@@ -43,6 +44,7 @@ E' buona prassi definire il nome della tabella del database MySQL in una proprie
 ?>
 ```
 
+### Connessione al database
 Attraverso il metodo `__construct()` del modello è possibile ereditare il metodo statico `database()` della classe `Core\Model` il quale restituisce un'istanza della classe `Helpers\Database`. Tale istanza potrà essere utilizzata in tutti i metodi del modello mediante l'utilizzo dell'oggetto `$db`.
 
 ```php
