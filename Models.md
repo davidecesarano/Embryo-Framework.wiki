@@ -50,7 +50,6 @@ Attraverso il metodo `__construct()` del modello è possibile ereditare il metod
 ```php
 <?php namespace Models;
 
-    use Core\Config;
     use Core\Model;
 
     class Page extends Model {
