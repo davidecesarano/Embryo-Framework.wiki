@@ -3,6 +3,7 @@
 * Generare un errore 404
 * Utilizzo di una Vista
 * Esempio
+
 ***
 
 Un _controller_ interpreta i dati in input provenienti dall'utente rimappandoli in comandi che sono inviati al modello ed eventualmente alla vista per effettuare le opportune variazioni. In altre parole è uno script associato ad una determinata azione (URI) che carica i modelli appropriati e renderizza il risultato sulla vista corretta.
@@ -19,7 +20,11 @@ $router->get('page/:id', 'Page@viewById');
 
 Per associare una URI ad un determinato _controller_ si usa la sintassi **NomeClasse@NomeMetodo**, dove **NomeClasse** è il nome della classe del _controller_ e **NomeMetodo** è il metodo della classe. La URI può contenere un parametro dinamico (di tipo **:url** o di tipo **:id**) da passare al metodo del _controller_.
 
-Un _controller_ estende la classe `Core\Controller` di base. 
+Un _controller_ estende la classe `Core\Controller` di base ereditandone diverse funzionalità, ossia:
+* caricare un modello;
+* caricare una vista;
+* generare un errore 404;
+* definire delle variabili da utilizzare nel template. 
 
 ```php
 <?php namespace Controllers;
@@ -27,17 +32,25 @@ Un _controller_ estende la classe `Core\Controller` di base.
     use Core\Controller;
 
     class Page extends Controller {
-        //...
+
+        public function viewById($id){
+            
+            // carica il modello
+            $this->loadModel('page');
+
+            // definisce delle variabili
+            $this->view->title = 'Hello World!';
+            $this->view->page = $this->page_model->viewById($id);
+            
+            // carica una vista
+            $this->loadView('page');
+
+        }
+
     }
 
 ?>
 ```
-Il _controller_ eredita dalla classe `Core\Controller`:
-
-* il metodo `$this->loadModel()` per il caricamento di un modello;
-* il metodo `$this->loadView()` per l'utilizzo di una vista;
-* il metodo `$this->loadError404()` per generare un errore 404;
-* l'oggetto `$this->view` per passare delle variabili utilizzabili nel template.
 
 ### Esempio
 Riprendendo l'esempio del [Workflow tipico](https://github.com/davidecesarano/Embryo-Framework/wiki/Workflow-tipico) vediamo nel dettaglio come si comporta il _controller_ `Page`. 
