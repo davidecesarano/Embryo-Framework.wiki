@@ -1,4 +1,13 @@
+* Definizione
+* Utilizzo di un Modello
+* Generare un errore 404
+* Utilizzo di una Vista
+* Esempio
+***
+
 Un _controller_ interpreta i dati in input provenienti dall'utente rimappandoli in comandi che sono inviati al modello ed eventualmente alla vista per effettuare le opportune variazioni. In altre parole è uno script associato ad una determinata azione (URI) che carica i modelli appropriati e renderizza il risultato sulla vista corretta.
+
+### Definizione
 
 I _controllers_ dell'applicazione sono contenuti nella directory **app/controllers**. In quest'ultima è possibile creare ulteriori sottocartelle secondo le specifiche dello standard [PSR-4](https://github.com/davidecesarano/Embryo-Framework/wiki/Namespace).
 
@@ -8,7 +17,7 @@ Un _controller_ è una semplice classe che presenta diversi metodi pubblici. Cia
 $router->get('page/:id', 'Page@viewById');
 ```
 
-Per associare una URI ad un determinato _controller_ si usa la sintassi **NomeClasseNomeMetodo**, dove **NomeClasse** è il nome della classe del _controller_ e **NomeMetodo** è il metodo della classe. La URI può contenere un parametro dinamico (di tipo **:url** o di tipo **:id**) da passare al metodo del _controller_.
+Per associare una URI ad un determinato _controller_ si usa la sintassi **NomeClasse@NomeMetodo**, dove **NomeClasse** è il nome della classe del _controller_ e **NomeMetodo** è il metodo della classe. La URI può contenere un parametro dinamico (di tipo **:url** o di tipo **:id**) da passare al metodo del _controller_.
 
 Un _controller_ estende la classe `Core\Controller` di base. 
 
@@ -23,7 +32,7 @@ Un _controller_ estende la classe `Core\Controller` di base.
 
 ?>
 ```
-Attraverso il metodo `__construct()` del _controller_ è possibile ereditare dalla classe `Core\Controller`:
+Il _controller_ eredita dalla classe `Core\Controller`:
 
 * il metodo `$this->loadModel()` per il caricamento di un modello;
 * il metodo `$this->loadView()` per l'utilizzo di una vista;
