@@ -74,7 +74,7 @@ Riprendendo l'esempio del [Workflow tipico](https://github.com/davidecesarano/Em
 ?>
 ```
 
-Il metodo `viewById` richiama il modello `page` attraverso il metodo `loadModel`, il quale definirà l'oggetto page_model.
+Il metodo `viewById` del _controller_ `page` richiama il modello `page` attraverso il metodo `loadModel`, il quale definirà l'oggetto `page_model`.
 
 ```php
 <?php namespace Models;
@@ -87,7 +87,7 @@ Il metodo `viewById` richiama il modello `page` attraverso il metodo `loadModel`
         private $table = 'pages';
                 
         public function __construct(){
-            parent::database(Config::get('database', 'local'));
+            parent::database();
         }
         
         public function viewById($id){
@@ -105,7 +105,7 @@ Il metodo `viewById` richiama il modello `page` attraverso il metodo `loadModel`
     }
 ```
 
-Attraverso l'oggetto è possibile richiamare il metodo `viewById` della classe del modello `Page` il quale inietterà nella proprietà `page` dell'oggetto `$view` le informazioni da utilizzare nel file **page.php** del template.
+Attraverso l'oggetto `page_model` è possibile richiamare il metodo `viewById` del modello `Page` il quale inietterà nella proprietà `page` dell'oggetto `$view` le informazioni da utilizzare nel file **page.php** del template.
 
 ```html
 <html>
