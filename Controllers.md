@@ -79,7 +79,6 @@ Il metodo `viewById` del _controller_ `page` richiama il modello `page` attraver
 ```php
 <?php namespace Models;
 
-    use Core\Config;
     use Core\Model;
 
     class Page extends Model {
