@@ -34,14 +34,16 @@ Un _controller_ estende la classe `Core\Controller` di base ereditandone diverse
 
         public function viewById($id){
             
-            // carica il modello
+            // carica il modello Page nell'oggetto $this->page_model
             $this->loadModel('page');
 
-            // definisce delle variabili
+            // definisce la variabile $title
             $this->view->title = 'Hello World!';
+            
+            // definisce oggetto $page
             $this->view->page = $this->page_model->viewById($id);
             
-            // carica una vista
+            // carica il file page.php del template
             $this->loadView('page');
 
         }
