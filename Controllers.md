@@ -1,7 +1,5 @@
 * Definizione
-* Utilizzo di un Modello
-* Generare un errore 404
-* Utilizzo di una Vista
+* Funzionalità
 * Esempio
 
 ***
@@ -20,6 +18,7 @@ $router->get('page/:id', 'Page@viewById');
 
 Per associare una URI ad un determinato _controller_ si usa la sintassi **NomeClasse@NomeMetodo**, dove **NomeClasse** è il nome della classe del _controller_ e **NomeMetodo** è il metodo della classe. La URI può contenere un parametro dinamico (di tipo **:url** o di tipo **:id**) da passare al metodo del _controller_.
 
+### Funzionalità
 Un _controller_ estende la classe `Core\Controller` di base ereditandone diverse funzionalità, ossia:
 * caricare un modello;
 * caricare una vista;
