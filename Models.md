@@ -1,5 +1,13 @@
+* Definizione
+* Collegamento alla tabella del database
+* Caricare uno o più modelli in un altro modello
+
+
+***
+
 Un modello fornisce i metodi di accesso ai dati utili dell'applicazione.
 
+### Definizione
 I _models_ dell'applicazione sono contenuti nella directory **app/models**. In quest'ultima è possibile creare ulteriori sottocartelle secondo le specifiche dello standard [PSR-4](https://github.com/davidecesarano/Embryo-Framework/wiki/Namespace).
 
 Un modello estende la classe `Core\Model` di base.
@@ -16,6 +24,7 @@ Un modello estende la classe `Core\Model` di base.
 ?>
 ```
 
+### Collegamento alla tabella del database
 E' buona prassi definire il nome della tabella del database MySQL in una proprietà privata della classe.
 
 ```php
@@ -47,7 +56,7 @@ Attraverso il metodo `__construct()` del modello è possibile ereditare il metod
         private $table = 'pages';
 
         public function __construct(){
-            parent::database(Config::get('database', 'local'));
+            parent::database();
         }
         
         public function viewById($id){
