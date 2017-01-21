@@ -19,10 +19,10 @@ Per associare una URI ad un determinato _controller_ si usa la sintassi **NomeCl
 
 ### Funzionalità
 Un _controller_ estende la classe `Core\Controller` di base ereditandone diverse funzionalità, ossia:
-* caricare un modello;
-* caricare una vista;
-* generare un errore 404;
-* definire delle variabili da utilizzare nel template. 
+* un metodo per caricare un modello;
+* un metodo per caricare una vista;
+* un metodo per generare un errore 404;
+* un oggetto per definire delle variabili/array/oggetti da utilizzare nel template. 
 
 ```php
 <?php namespace Controllers;
@@ -41,9 +41,19 @@ Un _controller_ estende la classe `Core\Controller` di base ereditandone diverse
             
             // definisce oggetto $page
             $this->view->page = $this->page_model->viewById($id);
+
+            // verifica se la pagina esiste
+            if($this->view->page){
             
-            // carica il file page.php del template
-            $this->loadView('page');
+                // carica il file page.php del template
+                $this->loadView('page');
+   
+            }else{
+
+                // genera un errore 404
+                $this->loadError404('page');
+
+            }
 
         }
 
