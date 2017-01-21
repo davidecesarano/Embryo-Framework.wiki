@@ -54,32 +54,8 @@ Le configurazioni generali dell'applicazione sono definite nel file **app/config
             'charset'     => 'utf-8',
             'robots'      => 'index, follow',
             'author'      => ''
-        ),
-        
-        /**
-         * Timezone
-         */
-        'timezone' => 'Europe/Rome',
-        
-        /**
-         * Debug
-         */
-        'debug' => 'development',
-        
-        /**
-         * Errori
-         */
-        'errors' => array(
-            'email'    => false,
-            'email_to' => '',
-            'display'  => true
-        ),
-        
-        /**
-         * Modalità "in manutenzione"
-         */
-        'maintenance' => 0
-        
+        )
+
     ));
 ```
 
@@ -132,7 +108,7 @@ I _middleware_ sono definiti nel file **app/config/Middlewares.php**.
 ```
 
 ### Alias
-L'alias delle dipendenze e di alcune classi helpers sono definite nel file **app/config/Alias.php**. 
+L'alias di alcune classi helpers sono definite nel file **app/config/Alias.php**. 
 
 ```php
     use Core\Config;
@@ -140,23 +116,11 @@ L'alias delle dipendenze e di alcune classi helpers sono definite nel file **app
     Config::set('alias', array(
         
         /**
-         * Assets delle dipendenze
-         */
-        'assets' => array(
-            'bootstrap'   => 'bootstrap',
-            'datatables'  => 'datatables/media',
-            'fontawesome' => 'font-awesome',
-            'jquery'      => 'jquery'
-        ),
-        
-        /**
          * Helpers
          */
         'helpers' => array(
-            'Asset'   => 'Helpers\Asset',
             'Date'    => 'Helpers\Date',
             'Session' => 'Helpers\Session',
-            'Text'    => 'Helpers\Text',
             'Token'   => 'Helpers\Token',
             'Widget'  => 'Helpers\Widget'
         )
