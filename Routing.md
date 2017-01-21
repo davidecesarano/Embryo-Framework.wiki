@@ -10,7 +10,7 @@ Il processo di _routing_ delle richieste è composto da una serie di operazioni 
 
 ### Definizione
 
-I _routes_ dell'applicazione sono definiti nel file **app/Routes.php**. 
+I _routes_ dell'applicazione sono definiti nel file **app/Routes.php** attraverso l'oggetto `$router`. 
 
 ```php
     use Core\Router;
@@ -18,24 +18,18 @@ I _routes_ dell'applicazione sono definiti nel file **app/Routes.php**.
     // router
     $router = new Router;
 
-    // scrivere qui i routes dell'applicazione...
+    // esempio di esecuzione di una closure
+    $router->get('foo', function(){
+        echo 'Hello World!';
+    });
+
+    // esempio di esecuzione di un controller:
+    $router->get('pages', 'Page@listAll');
 
     // esecuzione routes
     $router->execute();
 
 ?>
-```
-
-Per definire un _route_ si utilizza l'oggetto `$router`.
-
-```php
-// esempio di esecuzione di una closure
-$router->get('foo', function(){
-    echo 'Hello World!';
-});
-
-// esempio di esecuzione di un controller:
-$router->get('pages', 'Page@listAll');
 ```
 
 ### Metodi
@@ -75,16 +69,15 @@ Le URI dei _routes_ possono contenere dei parametri che possono essere passati d
 1. **:url** - Consentito l'utilizzo di lettere, numeri e alcuni caratteri speciali. 
 2. **:id** - Consentito l'utilizzo di soli numeri interi.
 
-Esempio di esecuzione di una _closure_:
-
 ```php
+// closure
 $router->get('page/:id', function($id){
     echo $id;
 });
-```
-Esempio di esecuzione di un _controller_:
 
-`$router->get('page/:id', 'Page@viewById');`
+// controller
+$router->get('page/:id', 'Page@viewById');
+```
 
 Il parametro, in questo caso, può essere richiamato nel metodo `viewById()` del _controller_ Page.
 
@@ -106,31 +99,32 @@ $router->get('post/:id/comments/:url', function($id, $url){
 
 E' possibile assegnare uno o più middleware ad un _route_.
 
-Esempio di esecuzione di una _closure_:
-
 ```php
+// closure
 $router->get('foo', ['middleware' => 'Test', function(){
     //...
 }]);
+
+// controller
+$router->get('foo', ['middleware' => 'Test', 'Foo@index']);
+
+// più middleware:
+$router->get('foo', ['middleware' => ['Test', 'Test_2'], 'Foo@index']);
 ```
-
-Esempio di esecuzione di un _controller_:
-
-`php $router->get('foo', ['middleware' => 'Test', 'Foo@index']);`
-
-Esempio di utilizzo con più middleware:
-
-`$router->get('foo', ['middleware' => ['Test', 'Test_2'], 'Foo@index']);`
 
 ### Gruppi
 
 Il metodo `$router->group()` consente di impostare un **prefisso** e, eventualmente, uno o più **middleware** comuni a più _route_.
 
-Esempio di utilizzo di un prefisso:
-
 ```php
+
+// esempio utilizzo di un prefisso
 $router->group('prefix', function() use($router){
+
+    // example.com/prefix/foo
     $router->get('foo', 'Test@foo');
+    
+    //example.com/prefix/foo-2
     $router->get('foo-2', function(){
         //..
     });
