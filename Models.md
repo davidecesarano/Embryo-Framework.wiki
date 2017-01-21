@@ -1,7 +1,7 @@
 Un modello fornisce i metodi di accesso ai dati utili dell'applicazione.
-* Definizione
-* Collegamento alla tabella del database
-* Connessione al database
+* [Definizione](#definizione)
+* [Collegamento alla tabella del database](#collegamento-alla-tabella-del-database)
+* [Connessione al database](#connessione-al-database)
 * Caricare uno o più modelli in un altro modello
 
 ***
