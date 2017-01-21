@@ -108,7 +108,7 @@ Il metodo `viewById` del _controller_ `page` richiama il modello `page` attraver
                 WHERE id = :id
             ")->value(
                 'id', $id
-            )->all();
+            )->single();
 
         }
         
