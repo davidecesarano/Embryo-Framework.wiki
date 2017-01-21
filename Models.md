@@ -1,12 +1,10 @@
+Un modello fornisce i metodi di accesso ai dati utili dell'applicazione.
 * Definizione
 * Collegamento alla tabella del database
 * Connessione al database
 * Caricare uno o più modelli in un altro modello
 
-
 ***
-
-Un modello fornisce i metodi di accesso ai dati utili dell'applicazione.
 
 ### Definizione
 I _models_ dell'applicazione sono contenuti nella directory **app/models**. In quest'ultima è possibile creare ulteriori sottocartelle secondo le specifiche dello standard [PSR-4](https://github.com/davidecesarano/Embryo-Framework/wiki/Namespace).
