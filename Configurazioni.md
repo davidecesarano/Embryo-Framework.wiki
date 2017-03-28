@@ -13,7 +13,7 @@
 
 ### Introduzione
 
-Le configurazioni dell'applicazione sono contenute nella cartella **app/config** e sono definite dalla classe `Core\Config` attraverso il metodo statico `set()`. Esse possono essere invocate attraverso il metodo statico `get()` e possono richiamare tre livelli di configurazione:
+Le configurazioni dell'applicazione sono contenute nella cartella **app/config**. Esse possono essere invocate attraverso il metodo statico `get()` e possono richiamare tre livelli di configurazione:
 
 ```php
 // invocare una configurazione di primo livello
@@ -31,32 +31,48 @@ $config = Config::get('app', 'template.public');
 Le configurazioni generali dell'applicazione sono definite nel file **app/config/App.php**.
 
 ```php
-    use Core\Config;
+    return [
+        
+        'app' => [
+            
+            /**
+             * Configurazioni: files|database
+             */
+            'driver' => 'files',
+            
+            /**
+             * Temi
+             */
+            'template' => [
+                'public' => 'default',
+                'admin'  => 'default'
+            ],
+            
+            /**
+             * Meta tag
+             */
+            'meta' => [
+                'title'       => 'Embryo',
+                'keywords'    => '',
+                'description' => '',
+                'language'    => 'it',
+                'charset'     => 'utf-8',
+                'robots'      => 'index, follow',
+                'author'      => ''
+            ],
+            
+            /**
+             * Time
+             */
+            'time' => [
+                'zone'   => 'Europe/Rome',
+                'locale' => 'ita',
+                'encode' => 'it_IT.utf8'
+            ]
+        
+        ]
     
-    Config::set('app', array(
-        
-        /**
-         * Temi
-         */
-        'template' => array(
-            'public' => 'default',
-            'admin'  => 'default'
-        ),
-        
-        /**
-         * Meta tag
-         */
-        'meta' => array(
-            'title'       => 'Embryo',
-            'keywords'    => '',
-            'description' => '',
-            'language'    => 'it',
-            'charset'     => 'utf-8',
-            'robots'      => 'index, follow',
-            'author'      => ''
-        )
-
-    ));
+    ];
 ```
 
 ### Database
@@ -64,77 +80,88 @@ Le configurazioni generali dell'applicazione sono definite nel file **app/config
 I database sono definiti nel file **app/config/Database.php**.
 
 ```php
-    use Core\Config;
-
-    Config::set('database', array(
+    return [
         
-        'localhost' => array(
-            'engine'   => 'mysql',
-            'host'     => 'localhost',
-            'name'     => '',
-            'user'     => '',
-            'password' => ''
-        )
-    ));
+        'database' => [
+        
+            'local' => [
+                'engine'   => 'mysql',
+                'host'     => '',
+                'name'     => '',
+                'user'     => '',  
+                'password' => ''
+            ]
+            
+        ]
+
+    ];
 ```
 
 ### E-Mail
 Gli account per l'invio di e-mail sono definiti nel file **app/config/Email.php**.
 
 ```php
-    use Core\Config;
+    return [
+        
+        'email' => [
+
+            'administrator' => [
+                'host'     => '',
+                'port'     => '',
+                'username' => '',
+                'password' => ''
+            ]
+            
+        ]
     
-    Config::set('email', array(
-        
-        'administrator' => array(
-            'host'     => '',
-            'port'     => '',
-            'username' => '',
-            'password' => ''
-        )
-        
-    ));
+    ];
 ```
 
 ### Middlewares
 I _middleware_ sono definiti nel file **app/config/Middlewares.php**.
 
 ```php
-   use Core\Config;
-    
-    Config::set('middlewares', array(
-        'Auth' => 'Auth@index'
-    ));
+   return [ 
+        
+        'middlewares' => [
+            'Auth' => 'Auth@index'
+        ]
+        
+    ];
 ```
 
 ### Alias
 L'alias di alcune classi helpers sono definite nel file **app/config/Alias.php**. 
 
 ```php
-    use Core\Config;
-    
-    Config::set('alias', array(
+    return [
         
-        /**
-         * Helpers
-         */
-        'helpers' => array(
-            'Date'    => 'Helpers\Date',
-            'Session' => 'Helpers\Session',
-            'Token'   => 'Helpers\Token',
-            'Widget'  => 'Helpers\Widget'
-        )
+        'alias' => [
+        
+            /**
+             * Helpers
+             */
+            'helpers' => [
+                'Date'     => 'Helpers\Date',
+                'Session'  => 'Helpers\Session',
+                'Token'    => 'Helpers\Token',
+                'Widget'   => 'Helpers\Widget'
+            ]
+            
+        ]
     
-    ));
+    ];
 ```
 
 ### Widgets
 I _widget_ sono definiti nel file **app/config/Widgets**.
 
 ```php
-     use Core\Config;
-    
-    Config::set('widgets', array(
-        '\\Controllers\\Widgets\\Page'
-    ));
+    return [ 
+        
+        'widgets' => [
+            '\\Controllers\\Widgets\\Page'
+        ]
+        
+    ];
 ```
