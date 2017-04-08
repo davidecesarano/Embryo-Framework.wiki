@@ -1,13 +1,13 @@
-* Introduzione
-* Applicazione
-* Database
-* Email
-* Error
-* Middlewares
-* Session
-* Widgets
-* Alias
-* Api
+* [Introduzione](https://github.com/davidecesarano/Embryo-Framework/wiki/Configurazioni#introduzione)
+* [Applicazione](https://github.com/davidecesarano/Embryo-Framework/wiki/Configurazioni#applicazione)
+* [Database](https://github.com/davidecesarano/Embryo-Framework/wiki/Configurazioni#database)
+* [Email](https://github.com/davidecesarano/Embryo-Framework/wiki/Configurazioni#email)
+* [Error](https://github.com/davidecesarano/Embryo-Framework/wiki/Configurazioni#error)
+* [Middlewares](https://github.com/davidecesarano/Embryo-Framework/wiki/Configurazioni#middlewares)
+* [Session](https://github.com/davidecesarano/Embryo-Framework/wiki/Configurazioni#session)
+* [Widgets](https://github.com/davidecesarano/Embryo-Framework/wiki/Configurazioni#widgets)
+* [Alias](https://github.com/davidecesarano/Embryo-Framework/wiki/Configurazioni#alias)
+* [Api](https://github.com/davidecesarano/Embryo-Framework/wiki/Configurazioni#api)
 
 ***
 
