@@ -1,4 +1,4 @@
-#Introduzione
+# Introduzione
 * [Home](https://github.com/davidecesarano/Embryo-Framework/wiki)
 * [[Requisiti]]
 * [[Installazione]]
@@ -6,7 +6,7 @@
 * [[Namespace]]
 * [[Workflow tipico]]
 
-#Le Basi
+# Le Basi
 * [[Configurazioni]]
 * [[Routing]]
 * [[Controllers]]
