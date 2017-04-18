@@ -70,7 +70,7 @@ Per includere gli elementi caratteristici di un template (ad es. header, footer 
     </head>
 ```
 **page.php**
-```php
+```html
 <?php $this->template_part('header'); ?>
     <body>
         <p>Benvenuto, sei nella pagina <?php echo $title; ?></p>
