@@ -1,13 +1,13 @@
-* [Introduzione](https://github.com/davidecesarano/Embryo-Framework/wiki/Configurazioni#introduzione)
-* [Applicazione](https://github.com/davidecesarano/Embryo-Framework/wiki/Configurazioni#applicazione)
-* [Database](https://github.com/davidecesarano/Embryo-Framework/wiki/Configurazioni#database)
-* [Email](https://github.com/davidecesarano/Embryo-Framework/wiki/Configurazioni#email)
-* [Error](https://github.com/davidecesarano/Embryo-Framework/wiki/Configurazioni#error)
-* [Middlewares](https://github.com/davidecesarano/Embryo-Framework/wiki/Configurazioni#middlewares)
-* [Session](https://github.com/davidecesarano/Embryo-Framework/wiki/Configurazioni#session)
-* [Widgets](https://github.com/davidecesarano/Embryo-Framework/wiki/Configurazioni#widgets)
-* [Alias](https://github.com/davidecesarano/Embryo-Framework/wiki/Configurazioni#alias)
-* [Api](https://github.com/davidecesarano/Embryo-Framework/wiki/Configurazioni#api)
+* [Introduzione](#introduzione)
+* [Applicazione](#applicazione)
+* [Database](#database)
+* [Email](#email)
+* [Errori](#errori)
+* [Middlewares](#middlewares)
+* [Session](#session)
+* [Widgets](#widgets)
+* [Alias](#alias)
+* [Api](#api)
 
 ***
 
@@ -97,7 +97,7 @@ I database sono definiti nel file **app/config/Database.php**.
     ];
 ```
 
-### E-Mail
+### Email
 Gli account per l'invio di e-mail sono definiti nel file **app/config/Email.php**.
 
 ```php
@@ -111,6 +111,24 @@ Gli account per l'invio di e-mail sono definiti nel file **app/config/Email.php*
                 'username' => '',
                 'password' => ''
             ]
+            
+        ]
+    
+    ];
+```
+
+### Errori
+La gestione degli errori è definita nel file **app/config/Error.php**.
+
+```php
+    return [
+        
+        'error' => [
+
+            'send_email'    => 0,
+            'send_email_to' => '',
+            'display'       => 1,
+            'debug'         => 'development'
             
         ]
     
