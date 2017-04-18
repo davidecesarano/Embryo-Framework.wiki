@@ -19,6 +19,7 @@ app/templates
         /header.php
         /index.php
         /page.php
+        /...
 ```
 
 ### Creare una vista
