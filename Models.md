@@ -66,3 +66,27 @@ Attraverso il metodo `__construct()` del modello è possibile ereditare il metod
 
 ?>
 ```
+
+### Caricare uno o più modelli in un altro modello
+Il caricamento di altri modelli è consentito utilizzando il metodo `loadModel` della classe `Core\Model`.
+
+```php
+<?php namespace Models;
+
+    use Core\Model;
+
+    class Post extends Model {
+
+        //...
+
+        public function categories(){
+        
+            $this->loadModel('category');
+            return $this->category_model->getAll();
+        
+        }
+
+    }
+
+?>
+```
