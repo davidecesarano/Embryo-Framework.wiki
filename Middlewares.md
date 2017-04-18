@@ -109,7 +109,7 @@ E' possibile passare un parametro al *middleware* attraverso la sintassi **NomeC
 return [ 
         
     'middlewares' => [
-        'User:name' => 'Test@index'
+        'User:name' => 'User@index'
     ]
         
 ];
@@ -123,8 +123,6 @@ $router->get('user', ['middleware' => 'User:username', 'User@index']);
 <?php 
    
     namespace Middleware;
-
-    use Helpers\Session;
 
     class User {
        
