@@ -46,3 +46,20 @@ La variabile `$title` potrà essere utilizzata nel file **page.php** in questo m
 ```
 
 ## Templating
+Per includere gli elementi caratteristici di un template (ad es. header, footer e sidebar) è possibile utilizzare il metodo `template_part()`.
+
+```html
+<!-- Header.php -->
+<html>
+    <head>
+        <title><?php echo $title; ?></title>
+    </head>
+```
+```html
+    <!-- Index.php -->
+<?php $this->template_part('header'); ?>
+    <body>
+        <p>Benvenuto, sei nella pagina <?php echo $title; ?></p>
+    </body>
+</html>
+```
