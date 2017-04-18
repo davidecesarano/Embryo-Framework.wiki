@@ -12,7 +12,7 @@ I file delle _view_ sono contenuti in una sottocartella della directory **app/te
 ```
 app/templates
   /public
-    /themename
+    /template-name
       /assets
       /views
         /footer.php
