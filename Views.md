@@ -6,7 +6,7 @@ Le _view_ rappresentano il componente di Embryo che si occupa di definire la str
 
 ***
 
-## Definizione
+### Definizione
 I file delle _view_ sono contenuti in una sottocartella della directory **app/templates** definita attraverso le [[Configurazioni]].
 
 ```
@@ -21,7 +21,7 @@ I file delle _view_ sono contenuti in una sottocartella della directory **app/te
         * page.php
 ```
 
-## Creare una vista
+### Creare una vista
 Le _view_ vengono create nei _controller_ una volta impostata la logica di business dell'applicazione. Ciò è possibile utilizzando il metodo `loadView()` della classe `Core\Controller`: il file verrà automaticamente richiamato dalla sottocartella indicata come tema dell'applicazione (non è necessario indicare l'estensione del file da richiamare).
 
 ```php
@@ -33,7 +33,7 @@ public function viewById($id){
 }       
 ```
 
-## Accesso ai dati
+### Accesso ai dati
 Attraverso l'oggetto `$this->view` è possibile definire delle variabili visualizzabili nel template.
 
 ```php
@@ -59,7 +59,7 @@ La variabile `$title` potrà essere utilizzata nel file **page.php** in questo m
 </html>
 ```
 
-## Templating
+### Templating
 Per includere gli elementi caratteristici di un template (ad es. header, footer e sidebar) è possibile utilizzare il metodo `template_part()`.
 
 **header.php**
