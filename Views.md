@@ -4,6 +4,8 @@ Le _view_ rappresentano il componente di Embryo che si occupa di definire la str
 * [Accesso ai dati](#accesso-ai-dati)
 * [Templating](#templating)
 
+***
+
 ## Definizione
 I file delle _view_ sono contenuti in una sottocartella della directory **app/templates** definita attraverso le [[Configurazioni]].
 
