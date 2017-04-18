@@ -2,7 +2,9 @@ La metodologia di utilizzo dei _namespace_ in Embryo è delineata nel [PSR-4](ht
 
 Lo standard PSR-4 prevede, nella definizione delle classi, la seguente forma:
 
-`\<NamespaceName>(\<SubNamespaceNames>)*\<ClassName>`
+```
+\<NamespaceName>(\<SubNamespaceNames>)*\<ClassName>
+```
 
 In Embryo questo standard può essere applicato per la creazione di **models**, **controllers** e **middleware**.
 
