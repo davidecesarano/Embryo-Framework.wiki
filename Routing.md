@@ -27,8 +27,6 @@ Le rotte (*routes*) dell'applicazione sono definite nel file **app/Routes.php** 
 
     // esecuzione rotte
     $router->execute();
-
-?>
 ```
 
 ### Metodi
