@@ -1,4 +1,4 @@
-Il processo di _routing_ (rotte) delle richieste è composto da una serie di operazioni che permettono ad Embryo di interpretare una richiesta HTTP in modo da associarvi l'esecuzione di una _closure_ o di un _controller_.
+Il processo di _routing_ (rotte) delle richieste è composto da una serie di operazioni che permettono ad Embryo di interpretare una richiesta HTTP in modo da associarvi l'esecuzione di una _closure_ (funzione anonima) o di un _controller_ (classe).
 * [Definizione](#definizione)
 * [Metodi](#metodi)
 * [Parametri](#parametri)
@@ -37,7 +37,7 @@ Il _router_ consente di identificare non solo la URI ma anche il metodo che il c
 1. *get()*. Metodo della richiesta di tipo **GET**.
 2. *post()*. Metodo della richiesta di tipo **POST**.
 3. *ajaxGet()*. Metodo della richiesta di tipo **GET** e **Ajax**.
-4. *ajaxPost()*. Metodo della richiesta di tipo **POST** e **Ajax.
+4. *ajaxPost()*. Metodo della richiesta di tipo **POST** e **Ajax**.
 5. *any()*. Qualsiasi tipologia di metodo della richiesta.
 
 ```php
@@ -68,9 +68,9 @@ $router->ajaxPost('contact', 'Contact@ajaxSend');
 
 ### Parametri
 
-Le URI dei _routes_ possono contenere dei parametri che possono essere passati dinamicamente al _controller_ o alla _closure_. I parametri sono due:
+Le URI delle rotte possono contenere dei parametri che possono essere passati dinamicamente al _controller_ o alla _closure_. I parametri sono due:
 
-1. **:url** - Consentito l'utilizzo di lettere, numeri e alcuni caratteri speciali. 
+1. **:url** - Consentito l'utilizzo dei simboli contenuti nella seguente espressione regolare: **[A-Za-z0-9-\/_.]+**.
 2. **:id** - Consentito l'utilizzo di soli numeri interi.
 
 ```php
@@ -83,15 +83,17 @@ $router->get('page/:id', function($id){
 $router->get('page/:id', 'Page@viewById');
 ```
 
-Il parametro, in questo caso, può essere richiamato nel metodo `viewById()` del _controller_ Page.
+Per quanto riguarda il __controller__ il parametro può essere richiamato nel metodo `viewById()` della classe `Page`.
 
 ```php
+//...
 public function viewById($id){
     echo $id;
 }
+//...
 ```
 
-E' possibile utilizzare più parametri per un solo _route_.
+E' possibile utilizzare più parametri per una sola rotta.
 
 ```php
 $router->get('post/:id/comments/:url', function($id, $url){
@@ -101,7 +103,7 @@ $router->get('post/:id/comments/:url', function($id, $url){
 
 ### Middleware
 
-E' possibile assegnare uno o più middleware ad un _route_.
+E' possibile assegnare uno o più [[middleware]] ad una rotta.
 
 ```php
 // closure
@@ -118,7 +120,7 @@ $router->get('foo', ['middleware' => ['Test', 'Test_2'], 'Foo@index']);
 
 ### Gruppi
 
-Il metodo `$router->group()` consente di impostare un **prefisso** e, eventualmente, uno o più **middleware** comuni a più _route_.
+Il metodo `$router->group()` consente di impostare un **prefisso** e, eventualmente, uno o più **middleware** comuni a più rotte.
 
 ```php
 
@@ -143,7 +145,7 @@ $router->group('prefix', ['middleware' => 'Test'], function() use($router){
 });
 ```
 
-E' possible aggiungere al middleware di gruppo uno o più middleware del _route_ singolo.
+E' possible aggiungere al middleware di gruppo uno o più middleware della rotta singola.
 
 ```php
 $router->group('prefix', ['middleware' => 'Test'], function() use($router){
