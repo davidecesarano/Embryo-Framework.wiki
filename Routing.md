@@ -103,7 +103,7 @@ $router->get('post/:id/comments/:url', function($id, $url){
 
 ### Middleware
 
-E' possibile assegnare uno o più [[middleware]] ad una rotta.
+E' possibile assegnare uno o più [middleware](https://github.com/davidecesarano/Embryo-Framework/wiki/Middlewares) ad una rotta.
 
 ```php
 // closure
