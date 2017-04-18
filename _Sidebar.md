@@ -15,6 +15,7 @@
 * [[Controllers]]
 * [[Models]]
 * [[Views]]
+* [[Templating]]
 * [[Errori]]
 * [[Sessioni]]
 
