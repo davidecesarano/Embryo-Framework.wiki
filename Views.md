@@ -3,6 +3,7 @@ Le _view_ rappresentano il componente di Embryo che si occupa di definire la str
 * [Creare una vista](#creare-una-vista)
 * [Accesso ai dati](#accesso-ai-dati)
 * [Templating](#templating)
+* Widgets
 
 ***
 
