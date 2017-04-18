@@ -11,10 +11,11 @@
 
 * [[Configurazioni]]
 * [[Routing]]
+* [[Middlewares]]
 * [[Controllers]]
 * [[Models]]
 * [[Views]]
-* [[Middlewares]]
+* [[Themes]]
 * [[Errori]]
 * [[Sessioni]]
 
