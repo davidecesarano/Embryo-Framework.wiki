@@ -7,7 +7,7 @@ Le _view_ rappresentano il componente di Embryo che si occupa di definire la str
 ***
 
 ### Definizione
-I file delle _view_ sono contenuti in una sottocartella della directory **app/templates** definita attraverso le [[Configurazioni]].
+I file delle _view_ sono contenuti in una sottocartella della directory **app/templates** definita attraverso le [Configurazioni](https://github.com/davidecesarano/Embryo-Framework/wiki/Configurazioni#applicazione).
 
 ```
 app/templates
