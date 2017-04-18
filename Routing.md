@@ -1,4 +1,4 @@
-Il processo di _routing_ delle richieste è composto da una serie di operazioni che permettono ad Embryo di interpretare una richiesta HTTP in modo da associarvi l'esecuzione di una _closure_ o di un _controller_.
+Il processo di _routing_ (rotte) delle richieste è composto da una serie di operazioni che permettono ad Embryo di interpretare una richiesta HTTP in modo da associarvi l'esecuzione di una _closure_ o di un _controller_.
 * [Definizione](#definizione)
 * [Metodi](#metodi)
 * [Parametri](#parametri)
@@ -9,7 +9,7 @@ Il processo di _routing_ delle richieste è composto da una serie di operazioni 
 
 ### Definizione
 
-I _routes_ dell'applicazione sono definiti nel file **app/Routes.php** attraverso l'oggetto `$router`. 
+Le rotte (*routes*) dell'applicazione sono definite nel file **app/Routes.php** attraverso l'oggetto `$router`. 
 
 ```php
     use Core\Router;
@@ -25,7 +25,7 @@ I _routes_ dell'applicazione sono definiti nel file **app/Routes.php** attravers
     // esempio di esecuzione di un controller:
     $router->get('pages', 'Page@listAll');
 
-    // esecuzione routes
+    // esecuzione rotte
     $router->execute();
 
 ?>
@@ -33,7 +33,12 @@ I _routes_ dell'applicazione sono definiti nel file **app/Routes.php** attravers
 
 ### Metodi
 
-Il _router_ consente di identificare non solo la URI ma anche il metodo che il client deve utilizzare per poter eseguire la richiesta. I metodi sono cinque: `get()`, `post()`, `ajaxGet()`, `ajaxPost()`, `any()`.
+Il _router_ consente di identificare non solo la URI ma anche il metodo che il client deve utilizzare per poter eseguire la richiesta. I metodi sono cinque: 
+1. *get()*. Metodo della richiesta di tipo **GET**.
+2. *post()*. Metodo della richiesta di tipo **POST**.
+3. *ajaxGet()*. Metodo della richiesta di tipo **GET** e **Ajax**.
+4. *ajaxPost()*. Metodo della richiesta di tipo **POST** e **Ajax.
+5. *any()*. Qualsiasi tipologia di metodo della richiesta.
 
 ```php
 /**
