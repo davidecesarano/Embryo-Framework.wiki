@@ -1,10 +1,10 @@
-* [Configurazione](#configurazione)
+* [Definizione](#definizione)
 * [Ambiente di Sviluppo](#ambiente-di-sviluppo)
 * [Logs](#logs)
 
 ***
 
-### Configurazione
+### Definizione
 Attraverso le [Configurazioni](https://github.com/davidecesarano/Embryo-Framework/wiki/Configurazioni#errori) è possibile definire la modalità di gestione e di visualizzazione degli errori:
 * *send_email*. Se settato a `1` invia un'email del primo errore giornaliero.
 * *send_email_to*. L'indirizzo di posta elettronica del destinatario dell'email contenente il primo errore.
