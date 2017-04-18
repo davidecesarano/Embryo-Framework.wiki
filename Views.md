@@ -32,7 +32,15 @@ return [
 ```
 app/templates
   /public
-    /template-name
+    /default
+      /assets
+      /views
+        /footer.php
+        /header.php
+        /index.php
+        /page.php
+        /...
+    /template-2
       /assets
       /views
         /footer.php
