@@ -23,7 +23,7 @@ app/templates
 ```
 
 ### Creare una vista
-Le _view_ vengono create nei _controller_ una volta impostata la logica di business dell'applicazione. Ciò è possibile utilizzando il metodo `loadView()` della classe `Core\Controller`: il file verrà automaticamente richiamato dalla sottocartella indicata come tema dell'applicazione (non è necessario indicare l'estensione del file da richiamare).
+Le _view_ vengono create nei _controller_ una volta impostata la logica di business dell'applicazione. Ciò è possibile utilizzando il metodo `loadView()` della classe `Core\Controller`: il file verrà automaticamente richiamato dalla sottocartella indicata come tema dell'applicazione.
 
 ```php
 public function viewById($id){
