@@ -2,53 +2,24 @@ Le _view_ rappresentano il componente di Embryo che si occupa di definire la str
 * [Definizione](#definizione)
 * [Creare una vista](#creare-una-vista)
 * [Accesso ai dati](#accesso-ai-dati)
-* [Templating](#templating)
-* Widgets
+* [Includere un file php](#includere-un-file-php)
 
 ***
 
 ### Definizione
-I file delle _view_ sono contenuti in una sottocartella della directory **app/templates** definita attraverso le [Configurazioni](https://github.com/davidecesarano/Embryo-Framework/wiki/Configurazioni#applicazione).
-
-```php
-return [
-        
-    'app' => [
-            
-        //...
-
-        /**
-         * Temi
-         */
-        'template' => [
-            'public' => 'default',
-            'admin'  => 'default'
-        ],
-        
-        //...
-    
-    ];
-```
+I file delle _view_ sono contenuti, di default, nella cartella **app/templates/default/views**.
 
 ```
-app/templates
-  /public
-    /default
-      /assets
-      /views
-        /footer.php
-        /header.php
-        /index.php
-        /page.php
-        /...
-    /template-2
-      /assets
-      /views
-        /footer.php
-        /header.php
-        /index.php
-        /page.php
-        /...
+- app
+  - templates
+    - public
+      - default
+        - assets
+        - views
+          - 404.php          
+          - footer.php
+          - header.php
+          - home.php
 ```
 
 ### Creare una vista
@@ -58,7 +29,7 @@ Le _view_ vengono create nei _controller_ una volta impostata la logica di busin
 public function viewById($id){
 
     //...
-    $this->loadView('page');
+    $this->loadView('example');
 
 }       
 ```
@@ -71,12 +42,12 @@ public function viewById($id){
 
     //...
     $this->view->title = 'Page Title';
-    $this->loadView('page');
+    $this->loadView('example');
 
 }       
 ```
 
-La variabile `$title` potrà essere utilizzata nel file **page.php** in questo modo:
+La variabile `$title` potrà essere utilizzata nel file **example.php** in questo modo:
 
 ```html
 <html>
@@ -89,8 +60,8 @@ La variabile `$title` potrà essere utilizzata nel file **page.php** in questo m
 </html>
 ```
 
-### Templating
-Per includere un file php nel template (ad es. header, footer e sidebar) è possibile utilizzare il metodo `template_part()`.
+### Includere un file php
+Per includere un file php nel template (ad es. header, footer e sidebar) è possibile utilizzare il metodo `template_part()` della classe `Core\View`.
 
 **header.php**
 ```html
@@ -99,7 +70,7 @@ Per includere un file php nel template (ad es. header, footer e sidebar) è poss
         <title><?php echo $title; ?></title>
     </head>
 ```
-**page.php**
+**example.php**
 ```html
 <?php $this->template_part('header'); ?>
     <body>
