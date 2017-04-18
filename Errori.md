@@ -17,3 +17,4 @@ La gestione e la visualizzazione degli errori e delle eccezioni dipende dalla ti
 * **Development**. In questa modalità ad ogni errore ed eccezione si visualizzerà l'errore (o l'eccezione) prodotto.
 
 ### Logs
+Gli errori giornalieri sono registrati in un file di log del tipo *log_YYYY_mm_dd* nella cartella **app/storage/logs**.
