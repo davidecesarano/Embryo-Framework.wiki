@@ -1,7 +1,9 @@
 ### Packagist
 E' possibile installare il framework attraverso [Packagist](https://packagist.org/packages/davidecesarano/embryo-framework) lanciando il comando 
 
-`$ composer create-project davidecesarano/embryo-framework foldername 1.* -s dev`
+```
+$ composer create-project davidecesarano/embryo-framework foldername 1.* -s dev
+```
 
 Dove _foldername_ è il nome della cartella dove verranno scaricati i file.
 
