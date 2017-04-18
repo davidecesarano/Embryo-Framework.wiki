@@ -122,9 +122,9 @@ $router->get('foo', ['middleware' => ['Test', 'Test_2'], 'Foo@index']);
 
 Il metodo `$router->group()` consente di impostare un **prefisso** e, eventualmente, uno o più **middleware** comuni a più rotte.
 
-```php
+Esempio utilizzo di un prefisso:
 
-// esempio utilizzo di un prefisso
+```php
 $router->group('prefix', function() use($router){
 
     // example.com/prefix/foo
