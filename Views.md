@@ -10,15 +10,15 @@ Le _view_ rappresentano il componente di Embryo che si occupa di definire la str
 I file delle _view_ sono contenuti in una sottocartella della directory **app/templates** definita attraverso le [[Configurazioni]].
 
 ```
-* templates
-  * public
-    * themename
-      * assets
-      * views
-        * footer.php
-        * header.php
-        * index.php
-        * page.php
+app/templates
+  /public
+    /themename
+      /assets
+      /views
+        /footer.php
+        /header.php
+        /index.php
+        /page.php
 ```
 
 ### Creare una vista
@@ -60,7 +60,7 @@ La variabile `$title` potrà essere utilizzata nel file **page.php** in questo m
 ```
 
 ### Templating
-Per includere gli elementi caratteristici di un template (ad es. header, footer e sidebar) è possibile utilizzare il metodo `template_part()`.
+Per includere un file php nel template (ad es. header, footer e sidebar) è possibile utilizzare il metodo `template_part()`.
 
 **header.php**
 ```html
