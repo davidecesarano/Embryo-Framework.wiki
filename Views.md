@@ -18,6 +18,7 @@ I file delle _view_ sono contenuti in una sottocartella della directory **app/te
         * footer.php
         * header.php
         * index.php
+        * page.php
 ```
 
 ## Creare una vista
@@ -61,15 +62,15 @@ La variabile `$title` potrà essere utilizzata nel file **page.php** in questo m
 ## Templating
 Per includere gli elementi caratteristici di un template (ad es. header, footer e sidebar) è possibile utilizzare il metodo `template_part()`.
 
-```php
-// header.php
+**header.php**
+```html
 <html>
     <head>
         <title><?php echo $title; ?></title>
     </head>
 ```
+**page.php**
 ```php
-// index.php
 <?php $this->template_part('header'); ?>
     <body>
         <p>Benvenuto, sei nella pagina <?php echo $title; ?></p>
