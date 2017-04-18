@@ -12,7 +12,7 @@ Attraverso le [Configurazioni](https://github.com/davidecesarano/Embryo-Framewor
 * *debug*. Definisce l'[ambiente di sviluppo](#ambiente-di-sviluppo).
 
 ### Ambiente di Sviluppo
-La gestione e la visualizzazione degli errori e delle eccezioni dipende dalla tipologia dell'ambiente di sviluppo scelto. Embryo prevede due modalità:
+La gestione e la visualizzazione degli errori e delle eccezioni dipende principalmente dalla tipologia dell'ambiente di sviluppo scelto. Embryo prevede due modalità:
 * **Production**. In questa modalità ad ogni errore ed eccezione si visualizzerà il messaggio: **Si è verificato un errore**.
 * **Development**. In questa modalità ad ogni errore ed eccezione si visualizzerà l'errore (o l'eccezione) prodotto.
 
