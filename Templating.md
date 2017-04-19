@@ -3,8 +3,8 @@ Un template è l'abito dell'applicazione. E' ciò che crea il design delle pagin
 * [Meta tag](#meta-tag)
 * [Funzioni utili](#funzioni-utili)
 * [Assets](#assets)
-* Passare Meta Tag, CSS e JavaScript da un *controller*
-* Widgets
+* [Passare Meta Tag, CSS e JavaScript da un controller](#passare-meta-tag-css-e-javascript-da-un-controller)
+* [Widgets](#widgets)
 
 ***
 
@@ -166,7 +166,7 @@ Gli _assets_ (css, javascript, immagini, font, ecc) possono essere definiti in d
 
 ### Passare Meta Tag, CSS e JavaScript da un *controller*
 
-Gli *assets* dell'applicazione possono essere definiti in un *controller* e passati al template (file php).
+Gli *assets* e i meta tag dell'applicazione possono essere definiti in un *controller* e passati al template (file php).
 
 ```php
 <?php namespace Controllers;
@@ -234,6 +234,52 @@ Gli *assets* dell'applicazione possono essere definiti in un *controller* e pass
 		}
 	    }
 	?>
+    </body>
+</html>
+```
+
+### Widgets
+I *widget* dell'applicazione sono definiti attraverso le [Configurazioni](https://github.com/davidecesarano/Embryo-Framework/wiki/Configurazioni#widgets) nel file **app/config/Widgets.php*.
+
+```php
+    return [ 
+        
+        'widgets' => [
+            '\\Controllers\\Widgets\\Widget'
+        ]
+        
+    ];
+```
+Nella cartella **app/controllers** creare la sottocartella **Widget** e in essa creare il *controller* **Widget**.
+```php
+<?php namespace Controllers\Widgets;
+    
+    use Core\Controller;
+
+    class Widget extends Controller {
+    
+        public function test(){
+        
+            $this->view->message = 'This is a Widget!';
+            $this->loadView('widget');
+
+        }
+
+    }
+```
+Il *widget* può essere invocato utilizzando l'*helper* **Widget** sotto forma di metodo statico della classe.
+```php
+Widget::method();
+```
+Creare il file *widget.php* e in esso richiamare il *widget* creato.
+```html
+<html>
+    <head></head>
+    <body>
+        <div class="container">
+            <h1>Widget Page</h1>
+            <?php Widget::test(); ?>
+        </div>
     </body>
 </html>
 ```
