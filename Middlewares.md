@@ -5,6 +5,8 @@ I *middleware* rappresentano dei componenti della applicazione web che fungono d
 * [Metodi](#metodi)
 * [Parametro](#parametro)
 
+***
+
 ### Definizione
 I *middleware* sono definiti nelle [Configurazioni](https://github.com/davidecesarano/Embryo-Framework/wiki/Configurazioni#middlewares) e invocati nelle [_routes_](https://github.com/davidecesarano/Embryo-Framework/wiki/Routing#middleware) dell'applicazione.
 
