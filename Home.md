@@ -21,6 +21,11 @@
   * [Alias](Configurazioni#alias)
   * [Api](Configurazioni#api)
 * [[Routing]]
+  * [Definizione](Routin#definizione)
+  * [Metodi](Routing#metodi)
+  * [Parametri](Routing#parametri)
+  * [Middleware](Routing#middleware)
+  * [Gruppi](Routing#gruppi)
 * [[Middlewares]]
 * [[Controllers]]
 * [[Models]]
