@@ -239,7 +239,7 @@ Gli *assets* e i meta tag dell'applicazione possono essere definiti in un *contr
 ```
 
 ### Widgets
-I *widget* dell'applicazione sono definiti attraverso le [Configurazioni](https://github.com/davidecesarano/Embryo-Framework/wiki/Configurazioni#widgets) nel file **app/config/Widgets.php*.
+I *widget* dell'applicazione sono definiti attraverso le [Configurazioni](https://github.com/davidecesarano/Embryo-Framework/wiki/Configurazioni#widgets) nel file **app/config/Widgets.php**.
 
 ```php
     return [ 
@@ -271,7 +271,7 @@ Il *widget* può essere invocato utilizzando l'*helper* **Widget** sotto forma d
 ```php
 Widget::method();
 ```
-Creare il file *widget.php* e in esso richiamare il *widget* creato.
+Creare il file **widget.php** e in esso richiamare il *widget* creato.
 ```html
 <html>
     <head></head>
