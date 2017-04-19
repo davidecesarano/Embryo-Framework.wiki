@@ -2,7 +2,7 @@ Un template è l'abito dell'applicazione. E' ciò che crea il design delle pagin
 * [Creare un template](#creare-un-template)
 * [Meta tag](#meta-tag)
 * [Funzioni utili](#funzioni-utili)
-* Assets
+* [Assets](#assets)
 * Passare Meta Tag, CSS e JavaScript da un *controller*
 * Widgets
 
@@ -22,7 +22,7 @@ Embryo è fornito di un template di default. E' possibile definire ulteriori tem
              * Temi
              */
             'template' => [
-                'public' => 'default',
+                'public' => 'default', // scrivere il nome della cartella del template
                 'admin'  => 'default'
             ],
             
@@ -31,6 +31,24 @@ Embryo è fornito di un template di default. E' possibile definire ulteriori tem
         ]
     
     ];
+```
+In **app/templates/public** creare la cartella del nuovo template. In essa è necessario creare due sottocartelle: **assets** (per gli *assets*) e **views** (per i file php). La strutta tipo del template è la seguente:
+
+```
+- new-template
+  - assets
+    - css
+    - fonts
+    - js
+    - images
+    - vendor
+  - views
+    - pages
+      - single.php
+    - error.php
+    - footer.php
+    - header.php
+    - home.php
 ```
 
 ### Meta tag
@@ -68,22 +86,19 @@ Embryo mette a disposizione diverse funzioni da poter utilizzare in qualsiasi fi
 
 La funzione *site_url* restituisce l'url dell'applicazione.
 ```php
-// http://www.example.com
-echo site_url();
+// http://www.example.com/page
+echo site_url('page');
 ```
-
 La funzione *template_url* restituisce l'url degli assets dell'applicazione.
 ```php
-// http://www.example.com/app/templates/public/assets/css/style.css
+// http://www.example.com/app/templates/public/default/assets/css/style.css
 echo template_url('css/style.css');
 ```
-
 La funzione *template_folder* restituisce l'url delle views dell'applicazione.
 ```php
 // http://www.example.com/app/templates/public/default/views/page.php
 echo template_folder('page.php');
 ```
-
 La funzione *vendor_url* restituisce l'url delle dipendenze dell'applicazione.
 ```php
 // http://www.example.com/vendor/assets/bootstrap/css/bootstrap.css
@@ -93,31 +108,27 @@ La funzione *title* restituisce il contenuto del meta tag title.
 ```php
 echo title();
 ```
-
 La funzione *keywords* restituisce il contenuto del meta tag keywords.
 ```php
 echo keywords();
 ```
-
 La funzione *description* restituisce il contenuto del meta tag description.
 ```php
 echo description();
 ```
-
 La funzione *meta_language* restituisce il contenuto del tag language.
 ```php
 echo meta_language();
 ```
-
 La funzione *meta_charset* restituisce il contenuto del meta tag charset.
 ```php
 echo meta_charset();
 ```
 
 ### Assets
-Gli _assets_ (file css, javascript, immagini, font, ecc) possono essere definiti in due punti del framework:
+Gli _assets_ (css, javascript, immagini, font, ecc) possono essere definiti in due punti del framework:
 1. nella cartella **assets** del template (app/templates/public/default/assets);
-2. nella cartella **vendor** del framework (app/vendor/assets).
+2. nella cartella **vendor** (dipendenze) del framework (app/vendor/assets).
 
 ```html
 <!DOCTYPE html>
@@ -140,4 +151,89 @@ Gli _assets_ (file css, javascript, immagini, font, ecc) possono essere definiti
 	
     <body>
         <div class="container">
+            <h1>Example Page</h1>
+        </div>
+
+        <!-- Bootstrap -->
+	<script src="<?php echo vendor_url('bootstrap/js/bootstrap.min.js'); ?>"></script>
+
+        <!-- Script -->
+	<script src="<?php echo template_url('js/script.js'); ?>"></script>
+
+    </body>
+</html>
+```
+
+### Passare Meta Tag, CSS e JavaScript da un *controller*
+
+Gli *assets* dell'applicazione possono essere definiti in un *controller* e passati al template (file php).
+
+```php
+<?php namespace Controllers;
+    
+    use Core\Controller;
+
+    class Page extends Controller {
+    
+        public function page(){
+        
+            // css
+            $this->view->css = [
+                vendor_url('bootstrap/css/bootstrap.min.css'),
+                template_url('assets/css/style.css')
+            ];
+
+            // js
+            $this->view->js = [
+                vendor_url('bootstrap/js/bootstrap.min.js'),
+                template_url('assets/js/script.js')
+            ];
+
+            // meta tag
+            $this->view->title = 'Example - '.title();
+            $this->view->keywords = 'example, keywords, page';
+            $this->view->description = 'Example page';
+
+            // template
+            $this->loadView('example');
+
+        }
+
+    }
+```
+
+```php
+<html lang="<?php echo meta_language(); ?>">
+    <head>
+        <meta charset="<?php echo meta_charset(); ?>">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="keywords" content="<?php echo $keywords; ?>">
+	<meta name="description" content="<?php echo $description; ?>">
+	<title><?php echo $title; ?></title>
+
+	<?php 
+	    if(isset($css)){
+	        foreach($css as $file){
+		    echo "<link href='".$file."' rel='stylesheet'>\n\t\t";
+		}
+	    }
+	?>
+
+    </head>
+	
+    <body>
+        <div class="container">
+            <h1>Example Page</h1>
+        </div>
+
+	<?php 
+	    if(isset($js)){
+	        foreach($js as $file){
+		    echo "<script src='".$file."'></script>\n\t\t";
+		}
+	    }
+	?>
+    </body>
+</html>
 ```
