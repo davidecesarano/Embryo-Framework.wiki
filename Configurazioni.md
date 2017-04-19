@@ -148,6 +148,23 @@ I _middleware_ sono definiti nel file **app/config/Middlewares.php**.
     ];
 ```
 
+### Session
+Le configurazioni della sessione sono definite nel file **app/config/Session.php*.
+
+```php
+    return [
+        
+        'session' => [
+            'driver'    => 'files',
+            'name'      => 'embryo_sess',
+            'timelife'  => 3600,
+            'table'     => ''
+            
+        ]
+        
+    ];
+```
+
 ### Alias
 L'alias di alcune classi helpers sono definite nel file **app/config/Alias.php**. 
 
@@ -172,7 +189,7 @@ L'alias di alcune classi helpers sono definite nel file **app/config/Alias.php**
 ```
 
 ### Widgets
-I _widget_ sono definiti nel file **app/config/Widgets**.
+I _widget_ sono definiti nel file **app/config/Widgets.php**.
 
 ```php
     return [ 
