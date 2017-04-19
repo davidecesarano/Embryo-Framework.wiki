@@ -9,7 +9,8 @@
 # Le Basi
 * [[Configurazioni]]
 * [[Routing]]
+* [[Middlewares]]
 * [[Controllers]]
 * [[Models]]
 * [[Views]]
-* [[Middlewares]]
+* [[Templating]]
