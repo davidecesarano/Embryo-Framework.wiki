@@ -1,7 +1,7 @@
 I *middleware* rappresentano dei componenti della applicazione web che fungono da filtri per le chiamate HTTP in entrata. Possono essere usati per esempio per gestire l'autenticazione, ridirigendo l'utente ad una pagina di errore nel caso cercasse di accedere ad una risorsa privata.
 
 * [Definizione](#definizione)
-* [Creare un *middleware*](#creare-un-middleware)
+* [Creare un middleware](#creare-un-middleware)
 * [Metodi](#metodi)
 * [Parametro](#parametro)
 
