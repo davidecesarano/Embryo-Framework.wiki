@@ -271,7 +271,11 @@ Il *widget* può essere invocato utilizzando l'*helper* **Widget** sotto forma d
 ```php
 Widget::method();
 ```
-Creare il file **widget.php** e in esso richiamare il *widget* creato.
+Creare il file **widget.php**.
+```html
+<p><?php echo $message; ?></p>
+```
+Richiamare il *widget* creato.
 ```html
 <html>
     <head></head>
