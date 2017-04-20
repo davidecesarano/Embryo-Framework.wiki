@@ -31,7 +31,7 @@
 * Image
 * Mail
 * Request
-* Session
+* [[Session]]
 * Token
 * Validation
 * Widget
