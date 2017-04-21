@@ -1,8 +1,8 @@
 Classe che si occupa della connessione al database MySQL attraverso l'estensione **PDO**.
-* Configurazioni
-* Connessione
-* Select
-* BindValue
+* [Configurazioni](#configurazioni)
+* [Connessione](#connessione)
+* [Select](#select)
+* [BindValue](#bindvalue)
 * Insert
 * Update
 * Delete
@@ -64,7 +64,8 @@ L'esecuzione della query può prevedere due tipi di estrazione:
 /**
  * All
  */
-$array = $db->query("SELECT * FROM table")->all(); // Array ( [0] => stdClass Object ( [nome] => ciao ) [1] => stdClass foreach($array as $key => $value){
+$array = $db->query("SELECT * FROM table")->all();
+foreach($array as $key => $value){
     echo $value->name;
 } 
 
@@ -76,15 +77,27 @@ echo $obj->name;
 ```
 
 ### BindValue
-Per evitare attacchi di *SQL Injection* è possibile passare i valori della query con l'ausilio di due metodi: *value* e values*.
+Per evitare attacchi di *SQL Injection* è possibile passare i valori della query con l'ausilio di due metodi: *value* e *values*.
 
 ```php
 $name = $_POST['name'];
 $surname = $_POST['surname'];
 
-// value
+// value = un solo parametro
 $data = $db->query("SELECT * FROM table WHERE name = :name")->value('name', $name)->all();
 
-// values
-$data = $db->query("SELECT * FROM table WHERE name = :name AND surname = :surname")->value(['name' => $name, 'surname' => $surname])->all();
+// values = più parametri
+$data = $db->query("SELECT * FROM table WHERE name = :name AND surname = :surname")->values(['name' => $name, 'surname' => $surname])->all();
 ```
+
+### Insert
+Il metodo *insert* provvede all'inserimento di record nella tabella:
+
+```php
+$array = [
+    'name' => 'value'
+];
+$db->insert('table', $array); 
+```
+
+### Update
